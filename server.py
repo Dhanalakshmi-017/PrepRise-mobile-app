@@ -27,7 +27,7 @@ import chatbot_engine
 import rag_service
 import chat_history_service
 
-PORT = 8000
+PORT = int(os.environ.get("PORT", 8000))
 DIRECTORY = os.path.dirname(os.path.abspath(__file__))
 
 ACTIVE_SESSIONS = {}
@@ -4375,17 +4375,10 @@ def run_server():
     ThreadingHTTPServer.allow_reuse_address = True
     local_ip = get_local_ip()
 
-    httpd = None
-    for try_port in range(port, port + 10):
-        try:
-            httpd = ThreadingHTTPServer(("", try_port), PrepRiseRequestHandler)
-            port = try_port
-            break
-        except OSError:
-            continue
-
-    if not httpd:
-        print(f"Error: Could not bind to any port between {port} and {port + 9}", file=sys.stderr)
+    try:
+        httpd = ThreadingHTTPServer(("", port), PrepRiseRequestHandler)
+    except OSError as e:
+        print(f"Error: Could not bind to port {port}: {e}", file=sys.stderr)
         sys.exit(1)
 
     print()

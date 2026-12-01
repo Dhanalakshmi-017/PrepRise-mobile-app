@@ -24,3 +24,7 @@ build/
 
 # Local API credentials
 preprise_flutter/lib/config/gemini_config.dart
+
+# Python cache
+__pycache__/
+*.pyc
