@@ -1,3 +1,4 @@
+HEAD
 # PrepRise — Placement Preparation Platform & AI Interview Engine
 
 Comprehensive placement preparation suite featuring:
@@ -91,3 +92,7 @@ Run the test suite confirming all 13 core assertions:
 node test_ats_engine.js
 ```
 
+
+# PrepRise-mobile-app
+PrepRise is an AI-powered placement preparation platform that helps students become career-ready through mock interviews, ATS resume analysis, coding and DSA practice, personalized AI feedback, career assistance, and performance tracking. Prepare smarter, practice better, and perform confidently.
+ be49d1c190ad1b2b0498480152e1e159f96c791e
