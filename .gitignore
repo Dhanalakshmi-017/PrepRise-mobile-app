@@ -1,0 +1,26 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Private and generated data
+ai_config.json
+chat_history.json
+interview_history.json
+password_resets.json
+sessions.json
+users.json
+chroma_db/
+scratch/
+PrepRise-Release.apk
+
+# Flutter generated files
+.dart_tool/
+build/
+
+# Local API credentials
+preprise_flutter/lib/config/gemini_config.dart

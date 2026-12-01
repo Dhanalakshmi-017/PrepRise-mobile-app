@@ -1,0 +1,2833 @@
+{
+  "pythonQuestions": [
+    {
+      "id": 1,
+      "question": "What data type would you use to store a whole number in Python?",
+      "options": [
+        "int",
+        "float",
+        "str",
+        "bool"
+      ],
+      "answer": 0,
+      "explanation": "The int data type in Python is used to store whole numbers."
+    },
+    {
+      "id": 2,
+      "question": "Which of the following is not a Python built-in data type?",
+      "options": [
+        "dict",
+        "array",
+        "set",
+        "frozenset"
+      ],
+      "answer": 1,
+      "explanation": "While dict, set, and frozenset are built-in types, array is not a built-in type but can be used with an imported module."
+    },
+    {
+      "id": 3,
+      "question": "Which of the following is an immutable data type?",
+      "options": [
+        "Lists",
+        "Dictionaries",
+        "Tuples",
+        "Sets"
+      ],
+      "answer": 2,
+      "explanation": "Tuples cannot be modified after creation, making them immutable in Python."
+    },
+    {
+      "id": 4,
+      "question": "Evaluate this pseudocode:\nSet x = [1, 2, 3]; If x is a list, print length of x, else print \"Not a list\"",
+      "options": [
+        "3",
+        "Not a list",
+        "Error",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "x is a list containing three elements [1, 2, 3], so its length is 3."
+    },
+    {
+      "id": 5,
+      "question": "What will be the output of print(\"Python\", \"Programming\", sep=\"-\")?",
+      "options": [
+        "Python-Programming",
+        "Python Programming",
+        "PythonProgramming",
+        "Python,Programming"
+      ],
+      "answer": 0,
+      "explanation": "The sep parameter specifies the separator string inserted between printed items."
+    },
+    {
+      "id": 6,
+      "question": "What is the output of:\nprint(\"Hello\", end='@'); print(\"World\")",
+      "options": [
+        "HelloWorld",
+        "Hello@World",
+        "Hello World",
+        "Hello@ World"
+      ],
+      "answer": 1,
+      "explanation": "The end parameter replaces the default newline with '@', joining the two print calls."
+    },
+    {
+      "id": 7,
+      "question": "Pseudocode: Print each element in list [1, 2, 3] with a space in between",
+      "options": [
+        "1 2 3",
+        "37623",
+        "[1, 2, 3]",
+        "37623"
+      ],
+      "answer": 0,
+      "explanation": "Printing each item separated by space gives: 1 2 3."
+    },
+    {
+      "id": 8,
+      "question": "Identify the error:\nprint(\"Hello World!\"))",
+      "options": [
+        "Missing quotation marks",
+        "Extra parenthesis",
+        "Missing parenthesis",
+        "No error"
+      ],
+      "answer": 1,
+      "explanation": "There is an extra closing parenthesis at the end of the print statement."
+    },
+    {
+      "id": 9,
+      "question": "What will happen if the condition in an if statement in Python evaluates to False?",
+      "options": [
+        "The program will stop",
+        "It will execute the else block",
+        "It will raise an error",
+        "It will skip to the next if"
+      ],
+      "answer": 1,
+      "explanation": "When the if condition evaluates to False, control branches to the else block if provided."
+    },
+    {
+      "id": 10,
+      "question": "What is the outcome if the elif and else blocks are missing in an if statement?",
+      "options": [
+        "Syntax error",
+        "The program will stop",
+        "Nothing, it's optional",
+        "Runtime error"
+      ],
+      "answer": 2,
+      "explanation": "In Python, both elif and else blocks are completely optional."
+    },
+    {
+      "id": 11,
+      "question": "What is the output of the following code?\nx = 10; if x > 5: print(\"Greater\")",
+      "options": [
+        "Error",
+        "Greater",
+        "Nothing",
+        "Less"
+      ],
+      "answer": 1,
+      "explanation": "Since 10 > 5 is True, the condition passes and prints 'Greater'."
+    },
+    {
+      "id": 12,
+      "question": "What will the following code print?\nx = 10; if x < 10: print(\"Less\"); else: print(\"Not Less\")",
+      "options": [
+        "Less",
+        "Not Less",
+        "Error",
+        "Nothing"
+      ],
+      "answer": 1,
+      "explanation": "Since 10 is not strictly less than 10, the condition evaluates to False and the else branch prints 'Not Less'."
+    },
+    {
+      "id": 13,
+      "question": "Pseudocode: Check if a number is divisible by 2, if yes print \"Even\", otherwise \"Odd\"",
+      "options": [
+        "Prints \"Even\"",
+        "Prints \"Odd\"",
+        "Error",
+        "No output"
+      ],
+      "answer": 0,
+      "explanation": "A number evenly divisible by 2 (remainder 0) is an Even number."
+    },
+    {
+      "id": 14,
+      "question": "Identify the error:\nif x > 10\nprint(\"Greater\")",
+      "options": [
+        "Missing parentheses around condition",
+        "No error",
+        "Missing colon after condition",
+        "Incorrect comparison operator"
+      ],
+      "answer": 2,
+      "explanation": "A colon (:) is required at the end of the if statement in Python."
+    },
+    {
+      "id": 15,
+      "question": "What is the use of a for loop in Python?",
+      "options": [
+        "To repeat a block a fixed number of times",
+        "To check a condition",
+        "To declare variables",
+        "To handle exceptions"
+      ],
+      "answer": 0,
+      "explanation": "For loops in Python iterate over sequences (like range, list, tuple, etc.) for a predetermined number of iterations."
+    },
+    {
+      "id": 16,
+      "question": "What does the continue statement do inside a loop?",
+      "options": [
+        "Pauses the loop",
+        "Stops the loop",
+        "Skips the current iteration",
+        "Exits the program"
+      ],
+      "answer": 2,
+      "explanation": "The continue statement rejects the remaining statements in the current iteration and jumps directly to the next iteration."
+    },
+    {
+      "id": 17,
+      "question": "What is the difference between a for loop and a while loop in Python?",
+      "options": [
+        "for is used for fixed iterations",
+        "while is faster than for",
+        "for can't use conditional statements",
+        "There is no difference"
+      ],
+      "answer": 0,
+      "explanation": "A for loop is generally used when the number of iterations is known or determined by an iterable."
+    },
+    {
+      "id": 18,
+      "question": "What is the output of the following code?\nfor i in range(3):\nprint(i)",
+      "options": [
+        "\"0 1 2\"",
+        "\"1 2 3\"",
+        "\"0 1 2 3\"",
+        "\"Error\""
+      ],
+      "answer": 0,
+      "explanation": "range(3) produces 0, 1, 2 sequentially."
+    },
+    {
+      "id": 19,
+      "question": "Pseudocode:\nSet x = 10; While x > 0, decrement x by 1, print x",
+      "options": [
+        "Prints numbers from 10 to 1",
+        "Prints numbers from 1 to 10",
+        "Prints numbers from 9 to 0",
+        "Infinite loop"
+      ],
+      "answer": 2,
+      "explanation": "Because x is decremented before each print, the printed values start at 9 and end at 0."
+    },
+    {
+      "id": 20,
+      "question": "Pseudocode:\nFor numbers 1 to 5, print number if it's odd",
+      "options": [
+        "Prints 1 3 5",
+        "Prints 2 4",
+        "Prints all numbers 1 to 5",
+        "No output"
+      ],
+      "answer": 0,
+      "explanation": "The odd numbers between 1 and 5 inclusive are 1, 3, and 5."
+    },
+    {
+      "id": 21,
+      "question": "Identify the error:\nfor i in range(5)\nprint(i)",
+      "options": [
+        "Missing colon after range(5)",
+        "Missing parentheses around print",
+        "Syntax error in range",
+        "No error"
+      ],
+      "answer": 0,
+      "explanation": "For loops in Python must end with a colon (:)."
+    },
+    {
+      "id": 22,
+      "question": "Find the mistake:\nwhile True:\nprint(\"Looping\");\nbreak",
+      "options": [
+        "Infinite loop",
+        "No error",
+        "The loop will never break",
+        "Incorrect use of print statement"
+      ],
+      "answer": 1,
+      "explanation": "The loop prints 'Looping' once and then encounters the break statement, terminating properly with no error."
+    },
+    {
+      "id": 23,
+      "question": "What is the main difference between a list and a tuple in Python?",
+      "options": [
+        "Syntax",
+        "Data type",
+        "Mutability",
+        "Method of declaration"
+      ],
+      "answer": 2,
+      "explanation": "Lists are mutable (elements can be modified), whereas tuples are immutable (read-only once created)."
+    },
+    {
+      "id": 24,
+      "question": "How do you access the last element of a list named myList?",
+      "options": [
+        "myList[0]",
+        "myList[-1]",
+        "myList[len(myList)]",
+        "myList[-2]"
+      ],
+      "answer": 1,
+      "explanation": "Negative index -1 in Python always targets the last element of a list or sequence."
+    },
+    {
+      "id": 25,
+      "question": "In Python, how can you combine two lists, list1 and list2?",
+      "options": [
+        "list1 + list2",
+        "list1.append(list2)",
+        "list1.combine(list2)",
+        "list1.extend(list2)"
+      ],
+      "answer": 0,
+      "explanation": "The + operator concatenates list1 and list2 to create and return a new combined list."
+    },
+    {
+      "id": 26,
+      "question": "What does myList[::-1] do?",
+      "options": [
+        "Reverses myList",
+        "Copies myList",
+        "Removes the last element from myList",
+        "Sorts myList in descending order"
+      ],
+      "answer": 0,
+      "explanation": "Slice notation [::-1] returns a reversed copy of the list."
+    },
+    {
+      "id": 27,
+      "question": "Identify the error:\nmyList = [1, 2, 3);\nmyList.append(4)",
+      "options": [
+        "Syntax error with the list declaration",
+        "append() method is used incorrectly",
+        "No error",
+        "Lists cannot contain integers"
+      ],
+      "answer": 0,
+      "explanation": "SyntaxError: Mismatched brackets. The list begins with '[' but ends with ')'."
+    },
+    {
+      "id": 28,
+      "question": "How do you access the value associated with a key 'k' in a dictionary 'd'?",
+      "options": [
+        "d('k')",
+        "d[k]",
+        "d.get('k')",
+        "All of the above"
+      ],
+      "answer": 2,
+      "explanation": "d.get('k') safely accesses the value associated with key 'k' without raising a KeyError if it is absent."
+    },
+    {
+      "id": 29,
+      "question": "Find the mistake:\nd = {'a': 1, 'b': 2};\nprint(d.get('c', 'Not Found'))",
+      "options": [
+        "Syntax error in the dictionary",
+        "get() method used incorrectly",
+        "Key 'c' doesn't exist",
+        "No error"
+      ],
+      "answer": 3,
+      "explanation": "No error: get() safely returns the default fallback 'Not Found' when the key 'c' is not present in d."
+    },
+    {
+      "id": 30,
+      "question": "In Python, what is a module?",
+      "options": [
+        "A data type",
+        "A built-in function",
+        "A file with definitions",
+        "A code block"
+      ],
+      "answer": 2,
+      "explanation": "A module in Python is simply a file containing Python code, functions, classes, and definitions that can be imported."
+    }
+  ],
+  "javaQuestions": [
+    {
+      "id": 1,
+      "question": "Which of these is not a feature of Java?",
+      "options": [
+        "Object-oriented",
+        "Platform-independent",
+        "Compiled",
+        "Interpreted language"
+      ],
+      "answer": 2,
+      "explanation": "Java source code compiles into platform-independent bytecode executed by the JVM rather than direct native machine code, distinguishing it from purely compiled languages."
+    },
+    {
+      "id": 2,
+      "question": "What is the purpose of the PATH environment variable in Java?",
+      "options": [
+        "To locate Java libraries",
+        "To store Java bytecode",
+        "To locate the Java compiler",
+        "To optimize Java code"
+      ],
+      "answer": 2,
+      "explanation": "The PATH environment variable enables operating system shells to locate the Java compiler (javac) and execution binaries from any terminal directory."
+    },
+    {
+      "id": 3,
+      "question": "In Java, how should class names be written?",
+      "options": [
+        "camelCase",
+        "snake_case",
+        "PascalCase",
+        "kebab-case"
+      ],
+      "answer": 2,
+      "explanation": "Java naming conventions specify that class and interface names should be written in PascalCase (UpperCamelCase), starting with an uppercase letter."
+    },
+    {
+      "id": 4,
+      "question": "Which of these is a single-line comment in Java?",
+      "options": [
+        "/* comment */",
+        "// comment",
+        "<!-- comment -->",
+        "% comment"
+      ],
+      "answer": 1,
+      "explanation": "In Java, // denotes a single-line comment, while /* ... */ is used for multi-line block comments."
+    },
+    {
+      "id": 5,
+      "question": "What is the default value of a boolean variable in Java?",
+      "options": [
+        "true",
+        "false",
+        "0",
+        "null"
+      ],
+      "answer": 1,
+      "explanation": "In Java, uninitialized primitive boolean member variables default to false."
+    },
+    {
+      "id": 6,
+      "question": "What is the result of this operation in Java:\n(int)(7.9)?",
+      "options": [
+        "7",
+        "7.9",
+        "8",
+        "Syntax Error"
+      ],
+      "answer": 0,
+      "explanation": "Explicit type casting of a floating-point number to int truncates the fractional decimal portion, yielding 7."
+    },
+    {
+      "id": 7,
+      "question": "Which keyword is used to define a constant variable in Java?",
+      "options": [
+        "final",
+        "static",
+        "const",
+        "immutable"
+      ],
+      "answer": 0,
+      "explanation": "The 'final' keyword in Java prevents a variable's value from being modified once it has been assigned."
+    },
+    {
+      "id": 8,
+      "question": "What is the range of the short data type in Java?",
+      "options": [
+        "-32768 to 32767",
+        "-128 to 127",
+        "-2147483648 to 2147483647",
+        "0 to 65535"
+      ],
+      "answer": 0,
+      "explanation": "A short in Java is a 16-bit signed integer ranging from -2^15 (-32,768) to 2^15 - 1 (32,767)."
+    },
+    {
+      "id": 9,
+      "question": "What will be the output of the following code snippet:\nint a = 10;\nint b = 20;\nSystem.out.println(a + b);",
+      "options": [
+        "10",
+        "20",
+        "30",
+        "Error"
+      ],
+      "answer": 2,
+      "explanation": "The '+' operator performs numeric addition on two integer operands, evaluating to 30."
+    },
+    {
+      "id": 10,
+      "question": "What does the following Java code print?\nint x = 5;\nint y = x++;\nSystem.out.println(y);",
+      "options": [
+        "5",
+        "6",
+        "Syntax Error",
+        "None of the above"
+      ],
+      "answer": 0,
+      "explanation": "The post-increment operator (x++) returns the current value of x (5) for assignment to y before incrementing x to 6."
+    },
+    {
+      "id": 11,
+      "question": "Determine the output:\nSET num = 8\nIF num MOD 2 = 0\nTHEN PRINT \"Even\"\nELSE\nPRINT \"Odd\"",
+      "options": [
+        "Even",
+        "Odd",
+        "Error",
+        "No output"
+      ],
+      "answer": 0,
+      "explanation": "8 MOD 2 produces 0, fulfilling the condition and printing 'Even'."
+    },
+    {
+      "id": 12,
+      "question": "Identify the error in this code:\nint[] nums = new int[2]; nums[0] = 1; nums[1] = 2; nums[2] = 3;",
+      "options": [
+        "Array index out of bounds",
+        "Incorrect array declaration",
+        "No error",
+        "Syntax error"
+      ],
+      "answer": 0,
+      "explanation": "An array of size 2 has valid zero-based indices 0 and 1. Accessing nums[2] throws an ArrayIndexOutOfBoundsException."
+    },
+    {
+      "id": 13,
+      "question": "Which control structure is used to execute a block of code multiple times?",
+      "options": [
+        "if",
+        "switch-case",
+        "for",
+        "try-catch"
+      ],
+      "answer": 2,
+      "explanation": "A 'for' loop is an iteration control structure designed to execute a block of code repeatedly."
+    },
+    {
+      "id": 14,
+      "question": "In a 'switch-case' statement, what is the role of the 'break' keyword?",
+      "options": [
+        "To pause the execution",
+        "To terminate the case block",
+        "To skip to the next case",
+        "To repeat the case block"
+      ],
+      "answer": 1,
+      "explanation": "The 'break' keyword terminates execution within the switch structure and prevents fall-through into following cases."
+    },
+    {
+      "id": 15,
+      "question": "What will the following loop print?\nfor(int i = 0;\ni < 3;\ni++){\nSystem.out.println(i);\n}",
+      "options": [
+        "0 1 2",
+        "1 2 3",
+        "0 1 2 3",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "The loop iterates for values i = 0, 1, and 2, printing each value on a new line."
+    },
+    {
+      "id": 16,
+      "question": "What will this pseudocode output?\n\nSET count = 5 DO PRINT count COUNTDOWN count",
+      "options": [
+        "5 4 3 2 1",
+        "5",
+        "1 2 3 4 5",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "The loop prints the count starting at 5 and counts downward until 1: 5 4 3 2 1."
+    },
+    {
+      "id": 17,
+      "question": "Identify the error in this code:\nfor(int i=0;\ni<=5;\ni++) {\nSystem.out.println(i);\n}\nSystem.out.println(i);",
+      "options": [
+        "Syntax error outside loop",
+        "No error",
+        "Variable i not accessible outside loop",
+        "Infinite loop"
+      ],
+      "answer": 2,
+      "explanation": "Variable i is declared in the for-loop header, so its scope is confined to the loop block. Referencing i outside causes a compilation error."
+    },
+    {
+      "id": 18,
+      "question": "Find the error in this code:\nint num = 1;\ndo{\nSystem.out.println(num);\nnum++;\n}\nwhile(num <= 3);\nSystem.out.println(num);",
+      "options": [
+        "Infinite loop",
+        "Syntax error",
+        "Prints wrong values",
+        "No error"
+      ],
+      "answer": 3,
+      "explanation": "This is completely valid Java syntax and logic. It prints 1, 2, 3 inside the loop and prints 4 after loop termination."
+    },
+    {
+      "id": 19,
+      "question": "In Java, what is the default value of an array of integers?",
+      "options": [
+        "0",
+        "null",
+        "1",
+        "-1"
+      ],
+      "answer": 0,
+      "explanation": "When a primitive integer array is instantiated, Java automatically initializes each element to 0."
+    },
+    {
+      "id": 20,
+      "question": "Which of these is not a valid way to instantiate an array in Java?",
+      "options": [
+        "int[] arr = new int[5];",
+        "int arr[] = new int[5];",
+        "int arr[] = {1, 2, 3, 4, 5};",
+        "int arr[] = int[5];"
+      ],
+      "answer": 3,
+      "explanation": "'int arr[] = int[5];' is missing the 'new' keyword required for dynamic array allocation in Java."
+    },
+    {
+      "id": 21,
+      "question": "What will the following code output:\nint[] arr = {1, 2, 3};\nfor(int num : arr) {\nSystem.out.println(num);\n}",
+      "options": [
+        "1 2 3",
+        "123",
+        "Error",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "The enhanced for-each loop visits each element in arr, outputting 1, 2, and 3."
+    },
+    {
+      "id": 22,
+      "question": "What will be the result of executing this code snippet?\nString[] names = {\"Java\", \"Python\", \"C++\"};\nSystem.out.println(names[1].length());",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "Error"
+      ],
+      "answer": 2,
+      "explanation": "names[1] refers to 'Python', which has a character length of 6."
+    },
+    {
+      "id": 23,
+      "question": "What will this pseudocode output?\nSET arr = [1, 2, 3] FOR EACH num IN arr PRINT num",
+      "options": [
+        "1 2 3",
+        "123",
+        "Error",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "The loop prints each item in the array sequentially: 1 2 3."
+    },
+    {
+      "id": 24,
+      "question": "What will be the result of this pseudocode?\n\nSET matrix = [[1, 2], [3, 4]]\nPRINT matrix[0][1]",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "matrix[0] is [1, 2], and index 1 accesses the second element, which is 2."
+    },
+    {
+      "id": 25,
+      "question": "Identify the issue in this code snippet:\nint[] numbers = new int[5];\nfor(int i = 0;\ni <= numbers.length;\ni++) {\nSystem.out.println(numbers[i]);\n}",
+      "options": [
+        "Out of bounds array access",
+        "No issue",
+        "Syntax error",
+        "Logic error"
+      ],
+      "answer": 0,
+      "explanation": "Condition i <= numbers.length causes an out-of-bounds access at index 5 on an array of length 5 (indices 0 through 4)."
+    },
+    {
+      "id": 26,
+      "question": "Find the error in this Java code:\nint[][] matrix = new int[2][2];\nmatrix[0][0] = 1;\nmatrix[0][1] = 2;\nmatrix[1][0] = 3;\nSystem.out.println(matrix[1][1]);",
+      "options": [
+        "Prints incorrect value",
+        "No error",
+        "Syntax error",
+        "Missing initialization for matrix[1][1]"
+      ],
+      "answer": 1,
+      "explanation": "There is no error. Java automatically initializes unset int elements to 0, so matrix[1][1] prints 0."
+    },
+    {
+      "id": 27,
+      "question": "Identify the flaw in this Java code:\nchar[] chars = new char[-1];",
+      "options": [
+        "Negative array size",
+        "Syntax error",
+        "No error",
+        "Logic error"
+      ],
+      "answer": 0,
+      "explanation": "Allocating an array with negative dimension results in a runtime NegativeArraySizeException."
+    },
+    {
+      "id": 28,
+      "question": "Which of these is not a principle of Object-Oriented Programming?",
+      "options": [
+        "Inheritance",
+        "Polymorphism",
+        "Compilation",
+        "Abstraction"
+      ],
+      "answer": 2,
+      "explanation": "The four pillars of OOP are Encapsulation, Abstraction, Inheritance, and Polymorphism. Compilation is not an OOP principle."
+    },
+    {
+      "id": 29,
+      "question": "What is an instance variable in Java?",
+      "options": [
+        "A variable defined inside a method",
+        "A variable defined outside of any method but inside a class",
+        "A static variable",
+        "A final variable"
+      ],
+      "answer": 1,
+      "explanation": "An instance variable belongs to an individual instance of a class and is declared outside any method or constructor."
+    },
+    {
+      "id": 30,
+      "question": "What is the purpose of a constructor in Java?",
+      "options": [
+        "To create an instance of a class",
+        "To initialize variables",
+        "To define methods",
+        "To declare classes"
+      ],
+      "answer": 1,
+      "explanation": "A constructor is invoked upon object creation primarily to initialize instance variables and configure initial state."
+    }
+  ],
+  "cQuestions": [
+    {
+      "id": 1,
+      "question": "Why is learning programming important in today's world?",
+      "options": [
+        "For academic purposes only",
+        "To automate and solve complex problems",
+        "Only for software development",
+        "For entertainment purposes only"
+      ],
+      "answer": 1,
+      "explanation": "Programming enables us to automate repetitive tasks and solve complex real-world problems across various industries, not just software development."
+    },
+    {
+      "id": 2,
+      "question": "Which of the following is true about interpreters?",
+      "options": [
+        "They execute programs faster than compilers",
+        "They translate the entire program at once",
+        "They translate and execute code line by line",
+        "They are not used in modern programming"
+      ],
+      "answer": 2,
+      "explanation": "Interpreters translate and execute source code one line at a time, unlike compilers which translate the entire program before execution."
+    },
+    {
+      "id": 3,
+      "question": "What is the primary purpose of writing a \"Hello World\" program when learning a new programming language?",
+      "options": [
+        "To test if the language supports string operations",
+        "To learn complex programming concepts",
+        "To demonstrate basic syntax and output",
+        "To introduce advanced programming features"
+      ],
+      "answer": 2,
+      "explanation": "A 'Hello World' program is traditionally the first program written to demonstrate the basic syntax of a language and verify that the development environment is set up correctly."
+    },
+    {
+      "id": 4,
+      "question": "Identify the error in this C program:\n#include <stdio.h>\nint main() {\n  print(\"Hello, World!\");\n  return 0;\n}",
+      "options": [
+        "Missing #include statement",
+        "Incorrect function name",
+        "Syntax error in return statement",
+        "No error"
+      ],
+      "answer": 1,
+      "explanation": "The correct function name in C is 'printf', not 'print'. The function print() does not exist in C's standard library."
+    },
+    {
+      "id": 5,
+      "question": "What data type would you use to store a character in C?",
+      "options": [
+        "int",
+        "float",
+        "char",
+        "double"
+      ],
+      "answer": 2,
+      "explanation": "The 'char' data type in C is specifically designed to store a single character and typically occupies 1 byte of memory."
+    },
+    {
+      "id": 6,
+      "question": "What is the size of 'int' data type in C?",
+      "options": [
+        "Depends on the system",
+        "4 bytes",
+        "8 bytes",
+        "2 bytes"
+      ],
+      "answer": 0,
+      "explanation": "The size of 'int' in C depends on the system and compiler. It is typically 4 bytes on modern 32-bit and 64-bit systems, but the C standard only guarantees a minimum of 2 bytes."
+    },
+    {
+      "id": 7,
+      "question": "What will be the output of the following C code?\nint main() {\n  char c = 'A';\n  printf(\"%d\", c);\n  return 0;\n}",
+      "options": [
+        "65",
+        "A",
+        "Syntax Error",
+        "None of these"
+      ],
+      "answer": 0,
+      "explanation": "The %d format specifier prints the integer (ASCII) value of the character. The ASCII value of 'A' is 65."
+    },
+    {
+      "id": 8,
+      "question": "Spot the error in this code snippet:\n#include <stdio.h>\nint main() {\n  const int age;\n  age = 30;\n  printf(\"%d\", age);\n  return 0;\n}",
+      "options": [
+        "Uninitialized constant",
+        "Missing return statement",
+        "Syntax error in printf statement",
+        "No error"
+      ],
+      "answer": 0,
+      "explanation": "A 'const' variable must be initialized at the time of declaration. Assigning a value to it later is not allowed in C."
+    },
+    {
+      "id": 9,
+      "question": "What is the purpose of the printf function in C?",
+      "options": [
+        "To read input",
+        "To print output",
+        "To perform calculations",
+        "To control program flow"
+      ],
+      "answer": 1,
+      "explanation": "printf() is the standard output function in C used to print formatted text and values to the console."
+    },
+    {
+      "id": 10,
+      "question": "What will the following C code output?\nint main() {\n  int num;\n  scanf(\"%d\", &num);\n  printf(\"%d\", num);\n  return 0;\n}",
+      "options": [
+        "The inputted number",
+        "%d",
+        "Syntax Error",
+        "Nothing"
+      ],
+      "answer": 0,
+      "explanation": "scanf reads an integer from the user and stores it in 'num'. printf then outputs that stored integer value."
+    },
+    {
+      "id": 11,
+      "question": "Identify the error in this C code:\nint main() {\n  int x;\n  scanf(\"%d\", x);\n  printf(\"%d\", x);\n  return 0;\n}",
+      "options": [
+        "Missing & in scanf",
+        "Wrong format specifier",
+        "No error",
+        "Syntax error"
+      ],
+      "answer": 0,
+      "explanation": "scanf requires the address of the variable using the '&' operator. It should be scanf(\"%d\", &x) to correctly store the input."
+    },
+    {
+      "id": 12,
+      "question": "Which operator is used for division in C?",
+      "options": [
+        "-",
+        "*",
+        "/",
+        "=+"
+      ],
+      "answer": 2,
+      "explanation": "The '/' operator performs division in C. For integers, it performs integer division (truncating the decimal part)."
+    },
+    {
+      "id": 13,
+      "question": "What does the '!' operator do in C?",
+      "options": [
+        "Negation",
+        "Addition",
+        "Multiplication",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "The '!' operator is the logical NOT operator. It negates a boolean expression — true becomes false and vice versa."
+    },
+    {
+      "id": 14,
+      "question": "What will be the output of the following C code?\nint main() {\n  int a = 10, b = 5;\n  printf(\"%d\", a / b);\n  return 0;\n}",
+      "options": [
+        "2",
+        "5",
+        "0",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "Integer division of 10 by 5 gives 2. Since both operands are integers, the result is an integer."
+    },
+    {
+      "id": 15,
+      "question": "What is the output of the following C code snippet?\nint main() {\n  int x = 10;\n  printf(\"%d\", x++ + ++x);\n  return 0;\n}",
+      "options": [
+        "20",
+        "21",
+        "22",
+        "23"
+      ],
+      "answer": 2,
+      "explanation": "This involves undefined behavior in C due to modifying x multiple times between sequence points. However, on many compilers, x++ evaluates to 10 (then x becomes 11), ++x makes x 12, so 10 + 12 = 22."
+    },
+    {
+      "id": 16,
+      "question": "What is the result of the following expression?\nint a = 1; int b = a++ + ++a;",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "This is technically undefined behavior in C. However, on many implementations: a++ yields 1 (a becomes 2), ++a makes a 3, so b = 1 + 3 = 4."
+    },
+    {
+      "id": 17,
+      "question": "Pseudocode:\nSET x TO 5, y TO 10\nIF x LESS THAN y THEN PRINT \"x is less than y\"\nELSE PRINT \"x is not less than y\"",
+      "options": [
+        "Prints \"x is less than y\"",
+        "Prints \"x is not less than y\"",
+        "Prints nothing",
+        "Syntax error"
+      ],
+      "answer": 0,
+      "explanation": "Since x (5) is less than y (10), the condition is true, so it prints \"x is less than y\"."
+    },
+    {
+      "id": 18,
+      "question": "Pseudocode:\nSET num TO 5\nIF num EQUALS 5 THEN PRINT \"Five\"\nELSE PRINT \"Not Five\"",
+      "options": [
+        "Prints \"Five\"",
+        "Prints \"Not Five\"",
+        "Prints nothing",
+        "Syntax error"
+      ],
+      "answer": 0,
+      "explanation": "num is set to 5, so the condition num EQUALS 5 is true, and it prints \"Five\"."
+    },
+    {
+      "id": 19,
+      "question": "Pseudocode:\nSET a TO 10, b TO 20\nIF a GREATER THAN b THEN PRINT \"a is greater\"\nELSE PRINT \"b is greater or equal\"",
+      "options": [
+        "Prints \"a is greater\"",
+        "Prints \"b is greater or equal\"",
+        "Prints nothing",
+        "Syntax error"
+      ],
+      "answer": 1,
+      "explanation": "Since a (10) is not greater than b (20), the condition is false, so the else branch executes: \"b is greater or equal\"."
+    },
+    {
+      "id": 20,
+      "question": "Pseudocode:\nSET c TO 15\nIF c MOD 2 EQUALS 0 THEN PRINT \"Even\"\nELSE PRINT \"Odd\"",
+      "options": [
+        "Prints \"Even\"",
+        "Prints \"Odd\"",
+        "Prints nothing",
+        "Syntax error"
+      ],
+      "answer": 1,
+      "explanation": "15 MOD 2 equals 1 (not 0), so the condition is false and it prints \"Odd\"."
+    },
+    {
+      "id": 21,
+      "question": "Spot the error:\nint main() {\n  int a = 10, b = 0;\n  printf(\"%d\", a / b);\n  return 0;\n}",
+      "options": [
+        "Division by zero",
+        "Syntax error",
+        "No error",
+        "Wrong format specifier"
+      ],
+      "answer": 0,
+      "explanation": "Dividing by zero causes undefined behavior in C, which typically results in a runtime error or crash."
+    },
+    {
+      "id": 22,
+      "question": "What does the break statement do in a loop?",
+      "options": [
+        "Exits the loop",
+        "Skips the current iteration",
+        "Repeats the loop",
+        "Does nothing"
+      ],
+      "answer": 0,
+      "explanation": "The break statement immediately terminates the loop and transfers control to the statement following the loop."
+    },
+    {
+      "id": 23,
+      "question": "In a switch statement, what happens if a break statement is omitted from a case?",
+      "options": [
+        "The program exits",
+        "The case is skipped",
+        "Fall-through to the next case",
+        "Syntax error"
+      ],
+      "answer": 2,
+      "explanation": "Without a break, execution 'falls through' to the next case block, executing its statements regardless of the case value."
+    },
+    {
+      "id": 24,
+      "question": "What is the purpose of the continue statement in loops?",
+      "options": [
+        "Terminates the loop",
+        "Skips to the next iteration",
+        "Does nothing",
+        "Exits the program"
+      ],
+      "answer": 1,
+      "explanation": "The continue statement skips the remaining code in the current iteration and jumps to the next iteration of the loop."
+    },
+    {
+      "id": 25,
+      "question": "When is a do-while loop preferred over a while loop?",
+      "options": [
+        "When the condition is complex",
+        "When the loop must execute at least once",
+        "When the loop should not execute",
+        "When the loop is infinite"
+      ],
+      "answer": 1,
+      "explanation": "A do-while loop executes the body first and then checks the condition, guaranteeing at least one execution."
+    },
+    {
+      "id": 26,
+      "question": "What will the following C code print?\nint main() {\n  for(int i = 0; i < 3; i++)\n  { printf(\"%d \", i); }\n  return 0;\n}",
+      "options": [
+        "0 1 2",
+        "1 2 3",
+        "0 1 2 3",
+        "1 2 3 4"
+      ],
+      "answer": 0,
+      "explanation": "The loop starts at i=0 and runs while i<3, so it prints 0, 1, and 2 separated by spaces."
+    },
+    {
+      "id": 27,
+      "question": "What does this C code do?\nint main() {\n  int i = 0;\n  while(i < 5) {\n    if(i == 2) break;\n    printf(\"%d \", i);\n    i++;\n  }\n  return 0;\n}",
+      "options": [
+        "Prints 0 1 2",
+        "Prints 0 1",
+        "Prints all numbers less than 5",
+        "Prints nothing"
+      ],
+      "answer": 1,
+      "explanation": "The loop prints i then increments. When i reaches 2, the break statement exits the loop before printing 2. So output is '0 1'."
+    },
+    {
+      "id": 28,
+      "question": "Pseudocode:\nSET num TO 10\nIF num EQUALS 10 THEN PRINT \"Ten\"\nELSE PRINT \"Not Ten\"",
+      "options": [
+        "Prints \"Ten\"",
+        "Prints \"Not Ten\"",
+        "Prints nothing",
+        "Syntax error"
+      ],
+      "answer": 0,
+      "explanation": "Since num equals 10, the condition is true and it prints \"Ten\"."
+    },
+    {
+      "id": 29,
+      "question": "Pseudocode:\nSET x TO 5\nWHILE x GREATER THAN 0 DO\n  PRINT x\n  DECREMENT x",
+      "options": [
+        "Prints numbers from 5 to 1 in descending order",
+        "Prints 5",
+        "Prints 0",
+        "Syntax error"
+      ],
+      "answer": 0,
+      "explanation": "The loop starts with x=5 and prints x before decrementing. It continues while x>0, printing 5, 4, 3, 2, 1."
+    },
+    {
+      "id": 30,
+      "question": "Pseudocode:\nFOR i FROM 1 TO 5\n  PRINT i",
+      "options": [
+        "Prints numbers from 1 to 5",
+        "Prints numbers from 1 to 4",
+        "Prints 5",
+        "Syntax error"
+      ],
+      "answer": 0,
+      "explanation": "The FOR loop iterates i from 1 to 5 inclusive, printing each value: 1, 2, 3, 4, 5."
+    }
+  ],
+  "pythonCodingQuestions": [
+    {
+      "id": 1,
+      "title": "1. Find the sum of two numbers",
+      "shortTitle": "Find the sum of two numbers",
+      "difficulty": "Easy",
+      "topic": "Basic",
+      "requiredInput": "4, 5",
+      "expectedOutput": "9",
+      "description": "Write a Python program to calculate the sum of two numbers.<br><br>Given two numbers <code>a</code> and <code>b</code>, compute and return their sum.",
+      "explanation": "Summing 4 and 5 gives 9 (4 + 5 = 9).",
+      "starterCode": "def find_sum(a: int, b: int) -> int:\n    # Write your Python code here\n    \n\n# Required Input: 4, 5\nprint(find_sum(4, 5))",
+      "hint": "Use the addition operator (+) between variables a and b: return a + b.",
+      "solution": "def find_sum(a: int, b: int) -> int:\n    return a + b\n\n# Required Input: 4, 5 -> Expected Output: 9\nprint(find_sum(4, 5))",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "a = 4, b = 5",
+          "output": "9"
+        },
+        {
+          "caseNum": 2,
+          "input": "a = 12, b = 18",
+          "output": "30"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 2,
+      "title": "2. Determine if a number is even or odd",
+      "shortTitle": "Determine if a number is even or odd",
+      "difficulty": "Easy",
+      "topic": "Basic",
+      "requiredInput": "7",
+      "expectedOutput": "Odd",
+      "description": "Write a Python function to check whether a given integer is even or odd.<br><br>Return <code>'Even'</code> if divisible by 2 with no remainder, otherwise return <code>'Odd'</code>.",
+      "explanation": "7 divided by 2 gives remainder 1, hence it is Odd.",
+      "starterCode": "def check_even_odd(n: int) -> str:\n    # Write your Python code here\n    \n\n# Required Input: 7\nprint(check_even_odd(7))",
+      "hint": "Use the modulo operator (% 2). If n % 2 == 0, the number is Even, otherwise Odd.",
+      "solution": "def check_even_odd(n: int) -> str:\n    return \"Even\" if n % 2 == 0 else \"Odd\"\n\n# Required Input: 7 -> Expected Output: Odd\nprint(check_even_odd(7))",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "n = 7",
+          "output": "Odd"
+        },
+        {
+          "caseNum": 2,
+          "input": "n = 12",
+          "output": "Even"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 3,
+      "title": "3. Find the largest of three numbers",
+      "shortTitle": "Find the largest of three numbers",
+      "difficulty": "Easy",
+      "topic": "Basic",
+      "requiredInput": "3, 9, 2",
+      "expectedOutput": "9",
+      "description": "Write a Python function that takes three numbers and returns the largest among them.",
+      "explanation": "Among 3, 9, and 2, 9 is the largest value.",
+      "starterCode": "def find_largest(a: int, b: int, c: int) -> int:\n    # Write your Python code here\n    \n\n# Required Input: 3, 9, 2\nprint(find_largest(3, 9, 2))",
+      "hint": "Use Python's built-in max(a, b, c) function, or check using conditional statements.",
+      "solution": "def find_largest(a: int, b: int, c: int) -> int:\n    return max(a, b, c)\n\n# Required Input: 3, 9, 2 -> Expected Output: 9\nprint(find_largest(3, 9, 2))",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "a = 3, b = 9, c = 2",
+          "output": "9"
+        },
+        {
+          "caseNum": 2,
+          "input": "a = 15, b = 4, c = 28",
+          "output": "28"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 4,
+      "title": "4. Reverse a string",
+      "shortTitle": "Reverse a string",
+      "difficulty": "Easy",
+      "topic": "String",
+      "requiredInput": "hello",
+      "expectedOutput": "olleh",
+      "description": "Write a Python function to reverse a given input string.",
+      "explanation": "Reversing 'hello' results in 'olleh'.",
+      "starterCode": "def reverse_string(s: str) -> str:\n    # Write your Python code here\n    \n\n# Required Input: \"hello\"\nprint(reverse_string(\"hello\"))",
+      "hint": "Use Python string slicing s[::-1] with step -1 to reverse any string in-place.",
+      "solution": "def reverse_string(s: str) -> str:\n    return s[::-1]\n\n# Required Input: \"hello\" -> Expected Output: \"olleh\"\nprint(reverse_string(\"hello\"))",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "s = 'hello'",
+          "output": "olleh"
+        },
+        {
+          "caseNum": 2,
+          "input": "s = 'python'",
+          "output": "nohtyp"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 5,
+      "title": "5. Check if a string is a palindrome",
+      "shortTitle": "Check if a string is a palindrome",
+      "difficulty": "Easy",
+      "topic": "String",
+      "requiredInput": "madam",
+      "expectedOutput": "True",
+      "description": "Write a Python function to check whether a given string is a palindrome (reads same forwards and backwards).",
+      "explanation": "'madam' backwards is 'madam', so it is True.",
+      "starterCode": "def is_palindrome(s: str) -> bool:\n    # Write your Python code here\n    \n\n# Required Input: \"madam\"\nprint(is_palindrome(\"madam\"))",
+      "hint": "Compare string s with its reversed slice s[::-1] using boolean comparison (s == s[::-1]).",
+      "solution": "def is_palindrome(s: str) -> bool:\n    return s == s[::-1]\n\n# Required Input: \"madam\" -> Expected Output: True\nprint(is_palindrome(\"madam\"))",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "s = 'madam'",
+          "output": "True"
+        },
+        {
+          "caseNum": 2,
+          "input": "s = 'robot'",
+          "output": "False"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 6,
+      "title": "6. Calculate the factorial of a number",
+      "shortTitle": "Calculate the factorial of a number",
+      "difficulty": "Easy",
+      "topic": "Math",
+      "requiredInput": "5",
+      "expectedOutput": "120",
+      "description": "Write a Python function to calculate the factorial of a non-negative integer n (n! = n * (n-1) * ... * 1).",
+      "explanation": "5! = 5 * 4 * 3 * 2 * 1 = 120.",
+      "starterCode": "def factorial(n: int) -> int:\n    # Write your Python code here\n    \n\n# Required Input: 5\nprint(factorial(5))",
+      "hint": "Multiply numbers from 1 to n using a loop, or import math and use math.factorial(n).",
+      "solution": "def factorial(n: int) -> int:\n    res = 1\n    for i in range(1, n + 1):\n        res *= i\n    return res\n\n# Required Input: 5 -> Expected Output: 120\nprint(factorial(5))",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "n = 5",
+          "output": "120"
+        },
+        {
+          "caseNum": 2,
+          "input": "n = 6",
+          "output": "720"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 7,
+      "title": "7. Find the sum of all numbers in a list",
+      "shortTitle": "Find the sum of all numbers in a list",
+      "difficulty": "Easy",
+      "topic": "List",
+      "requiredInput": "[1, 2, 3, 4, 5]",
+      "expectedOutput": "15",
+      "description": "Write a Python function that takes a list of numbers and returns their total sum.",
+      "explanation": "1 + 2 + 3 + 4 + 5 = 15.",
+      "starterCode": "def sum_list(nums: list[int]) -> int:\n    # Write your Python code here\n    \n\n# Required Input: [1, 2, 3, 4, 5]\nprint(sum_list([1, 2, 3, 4, 5]))",
+      "hint": "Use Python's built-in sum(nums) or iterate through the list adding each number.",
+      "solution": "def sum_list(nums: list[int]) -> int:\n    return sum(nums)\n\n# Required Input: [1, 2, 3, 4, 5] -> Expected Output: 15\nprint(sum_list([1, 2, 3, 4, 5]))",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "nums = [1, 2, 3, 4, 5]",
+          "output": "15"
+        },
+        {
+          "caseNum": 2,
+          "input": "nums = [10, 20, 30]",
+          "output": "60"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 8,
+      "title": "8. Count the number of vowels in a string",
+      "shortTitle": "Count the number of vowels in a string",
+      "difficulty": "Easy",
+      "topic": "String",
+      "requiredInput": "education",
+      "expectedOutput": "5",
+      "description": "Write a Python function to count how many vowels (a, e, i, o, u) occur in a given string.",
+      "explanation": "In 'education', the vowels are 'e', 'u', 'a', 'i', 'o', totaling 5 vowels.",
+      "starterCode": "def count_vowels(s: str) -> int:\n    # Write your Python code here\n    \n\n# Required Input: \"education\"\nprint(count_vowels(\"education\"))",
+      "hint": "Iterate through the string: sum(1 for ch in s if ch.lower() in 'aeiou').",
+      "solution": "def count_vowels(s: str) -> int:\n    vowels = \"aeiouAEIOU\"\n    return sum(1 for ch in s if ch in vowels)\n\n# Required Input: \"education\" -> Expected Output: 5\nprint(count_vowels(\"education\"))",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "s = 'education'",
+          "output": "5"
+        },
+        {
+          "caseNum": 2,
+          "input": "s = 'PrepRise'",
+          "output": "3"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 9,
+      "title": "9. Generate the Fibonacci sequence up to n terms",
+      "shortTitle": "Generate the Fibonacci sequence up to n terms",
+      "difficulty": "Medium",
+      "topic": "Algorithm",
+      "requiredInput": "5",
+      "expectedOutput": "[0, 1, 1, 2, 3]",
+      "description": "Write a Python function to generate the first n numbers of the Fibonacci sequence, starting at 0.",
+      "explanation": "The first 5 Fibonacci terms are 0, 1, 1, 2, 3.",
+      "starterCode": "def fibonacci(n: int) -> list[int]:\n    # Write your Python code here\n    \n\n# Required Input: 5\nprint(fibonacci(5))",
+      "hint": "Start with [0, 1]. In a while loop, append fib[-1] + fib[-2] until len(fib) == n.",
+      "solution": "def fibonacci(n: int) -> list[int]:\n    if n <= 0: return []\n    if n == 1: return [0]\n    fib = [0, 1]\n    while len(fib) < n:\n        fib.append(fib[-1] + fib[-2])\n    return fib\n\n# Required Input: 5 -> Expected Output: [0, 1, 1, 2, 3]\nprint(fibonacci(5))",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "n = 5",
+          "output": "[0, 1, 1, 2, 3]"
+        },
+        {
+          "caseNum": 2,
+          "input": "n = 7",
+          "output": "[0, 1, 1, 2, 3, 5, 8]"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 10,
+      "title": "10. Find the second largest number in a list",
+      "shortTitle": "Find the second largest number in a list",
+      "difficulty": "Medium",
+      "topic": "List",
+      "requiredInput": "[4, 3, 1, 2]",
+      "expectedOutput": "3",
+      "description": "Write a Python function to determine the second largest distinct number in a list of integers.",
+      "explanation": "Distinct sorted list is [1, 2, 3, 4], so the second largest is 3.",
+      "starterCode": "def second_largest(nums: list[int]) -> int:\n    # Write your Python code here\n    \n\n# Required Input: [4, 3, 1, 2]\nprint(second_largest([4, 3, 1, 2]))",
+      "hint": "Remove duplicates using set(nums), sort the list in ascending order, and return index -2.",
+      "solution": "def second_largest(nums: list[int]) -> int:\n    unique_sorted = sorted(list(set(nums)))\n    if len(unique_sorted) < 2:\n        return -1\n    return unique_sorted[-2]\n\n# Required Input: [4, 3, 1, 2] -> Expected Output: 3\nprint(second_largest([4, 3, 1, 2]))",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "nums = [4, 3, 1, 2]",
+          "output": "3"
+        },
+        {
+          "caseNum": 2,
+          "input": "nums = [10, 5, 20, 15]",
+          "output": "15"
+        }
+      ],
+      "solved": false
+    }
+  ],
+  "javaCodingQuestions": [
+    {
+      "id": 1,
+      "title": "1. Find the sum of two numbers",
+      "shortTitle": "Find the sum of two numbers",
+      "difficulty": "Easy",
+      "topic": "Basic",
+      "requiredInput": "4, 5",
+      "expectedOutput": "9",
+      "description": "Write a Java program to calculate the sum of two numbers.<br><br>Given two integers <code>a</code> and <code>b</code>, compute and print their sum.",
+      "explanation": "Sum of 4 and 5 gives 9 (4 + 5 = 9).",
+      "starterCode": "public class Solution {\n    public static void main(String[] args) {\n        int a = 4, b = 5;\n        // Write your Java code here\n        \n\n    }\n}",
+      "hint": "Use the addition operator (+): int sum = a + b; System.out.println(sum);",
+      "solution": "public class Solution {\n    public static void main(String[] args) {\n        int a = 4, b = 5;\n        int sum = a + b;\n        System.out.println(sum);\n    }\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "4, 5",
+          "output": "9"
+        },
+        {
+          "caseNum": 2,
+          "input": "10, 20",
+          "output": "30"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 2,
+      "title": "2. Determine if a number is even or odd",
+      "shortTitle": "Determine if a number is even or odd",
+      "difficulty": "Easy",
+      "topic": "Basic",
+      "requiredInput": "7",
+      "expectedOutput": "Odd",
+      "description": "Write a Java program to check whether a given integer is even or odd.<br><br>Print <code>Even</code> if divisible by 2 with no remainder, otherwise print <code>Odd</code>.",
+      "explanation": "7 divided by 2 gives remainder 1, hence it is Odd.",
+      "starterCode": "public class Solution {\n    public static void main(String[] args) {\n        int number = 7;\n        // Write your Java code here\n        \n\n    }\n}",
+      "hint": "Use modulo operator (%): if (number % 2 == 0) System.out.println(\"Even\"); else System.out.println(\"Odd\");",
+      "solution": "public class Solution {\n    public static void main(String[] args) {\n        int number = 7;\n        if (number % 2 == 0) {\n            System.out.println(\"Even\");\n        } else {\n            System.out.println(\"Odd\");\n        }\n    }\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "7",
+          "output": "Odd"
+        },
+        {
+          "caseNum": 2,
+          "input": "14",
+          "output": "Even"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 3,
+      "title": "3. Find the largest of three numbers",
+      "shortTitle": "Find the largest of three numbers",
+      "difficulty": "Easy",
+      "topic": "Conditional",
+      "requiredInput": "3, 9, 2",
+      "expectedOutput": "9",
+      "description": "Write a Java program to find the largest value among three given numbers.",
+      "explanation": "Among 3, 9, and 2, the largest value is 9.",
+      "starterCode": "public class Solution {\n    public static void main(String[] args) {\n        int a = 3, b = 9, c = 2;\n        // Write your Java code here\n        \n\n    }\n}",
+      "hint": "Use Math.max(a, Math.max(b, c)) or if-else conditions to find the largest number.",
+      "solution": "public class Solution {\n    public static void main(String[] args) {\n        int a = 3, b = 9, c = 2;\n        int max = Math.max(a, Math.max(b, c));\n        System.out.println(max);\n    }\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "3, 9, 2",
+          "output": "9"
+        },
+        {
+          "caseNum": 2,
+          "input": "15, 8, 23",
+          "output": "23"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 4,
+      "title": "4. Reverse a string",
+      "shortTitle": "Reverse a string",
+      "difficulty": "Easy",
+      "topic": "Strings",
+      "requiredInput": "hello",
+      "expectedOutput": "olleh",
+      "description": "Write a Java program to reverse a given string and print the reversed result.",
+      "explanation": "Reversing \"hello\" gives \"olleh\".",
+      "starterCode": "public class Solution {\n    public static void main(String[] args) {\n        String str = \"hello\";\n        // Write your Java code here\n        \n\n    }\n}",
+      "hint": "Use StringBuilder: new StringBuilder(str).reverse().toString();",
+      "solution": "public class Solution {\n    public static void main(String[] args) {\n        String str = \"hello\";\n        String reversed = new StringBuilder(str).reverse().toString();\n        System.out.println(reversed);\n    }\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "hello",
+          "output": "olleh"
+        },
+        {
+          "caseNum": 2,
+          "input": "preprise",
+          "output": "esirperp"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 5,
+      "title": "5. Check if a string is a palindrome",
+      "shortTitle": "Check if a string is a palindrome",
+      "difficulty": "Easy",
+      "topic": "Strings",
+      "requiredInput": "madam",
+      "expectedOutput": "true",
+      "description": "Write a Java program to check if a given string reads the same backwards as forwards.<br><br>Print <code>true</code> if it is a palindrome, otherwise <code>false</code>.",
+      "explanation": "'madam' reversed is 'madam', hence true.",
+      "starterCode": "public class Solution {\n    public static void main(String[] args) {\n        String str = \"madam\";\n        // Write your Java code here\n        \n\n    }\n}",
+      "hint": "Compare str with its reversed version using str.equals(new StringBuilder(str).reverse().toString()).",
+      "solution": "public class Solution {\n    public static void main(String[] args) {\n        String str = \"madam\";\n        boolean isPalindrome = str.equals(new StringBuilder(str).reverse().toString());\n        System.out.println(isPalindrome);\n    }\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "madam",
+          "output": "true"
+        },
+        {
+          "caseNum": 2,
+          "input": "java",
+          "output": "false"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 6,
+      "title": "6. Calculate the factorial of a number",
+      "shortTitle": "Calculate the factorial of a number",
+      "difficulty": "Easy",
+      "topic": "Loops",
+      "requiredInput": "5",
+      "expectedOutput": "120",
+      "description": "Write a Java program to calculate the factorial of a given positive integer (n! = 1 * 2 * ... * n).",
+      "explanation": "5! = 1 * 2 * 3 * 4 * 5 = 120.",
+      "starterCode": "public class Solution {\n    public static void main(String[] args) {\n        int n = 5;\n        long fact = 1;\n        // Write your Java code here\n        \n\n    }\n}",
+      "hint": "Loop from 1 to n multiplying fact *= i, then print fact.",
+      "solution": "public class Solution {\n    public static void main(String[] args) {\n        int n = 5;\n        long fact = 1;\n        for (int i = 1; i <= n; i++) {\n            fact *= i;\n        }\n        System.out.println(fact);\n    }\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "5",
+          "output": "120"
+        },
+        {
+          "caseNum": 2,
+          "input": "6",
+          "output": "720"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 7,
+      "title": "7. Find the sum of all numbers in a list",
+      "shortTitle": "Find the sum of all numbers in a list",
+      "difficulty": "Easy",
+      "topic": "Arrays",
+      "requiredInput": "[1, 2, 3, 4, 5]",
+      "expectedOutput": "15",
+      "description": "Write a Java program to calculate the sum of all elements in an integer array.",
+      "explanation": "1 + 2 + 3 + 4 + 5 = 15.",
+      "starterCode": "public class Solution {\n    public static void main(String[] args) {\n        int[] numbers = {1, 2, 3, 4, 5};\n        int sum = 0;\n        // Write your Java code here\n        \n\n    }\n}",
+      "hint": "Iterate through the array with an enhanced for-loop: for (int num : numbers) sum += num;",
+      "solution": "public class Solution {\n    public static void main(String[] args) {\n        int[] numbers = {1, 2, 3, 4, 5};\n        int sum = 0;\n        for (int num : numbers) {\n            sum += num;\n        }\n        System.out.println(sum);\n    }\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "[1, 2, 3, 4, 5]",
+          "output": "15"
+        },
+        {
+          "caseNum": 2,
+          "input": "[10, 20, 30]",
+          "output": "60"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 8,
+      "title": "8. Count the number of vowels in a string",
+      "shortTitle": "Count the number of vowels in a string",
+      "difficulty": "Easy",
+      "topic": "Strings",
+      "requiredInput": "education",
+      "expectedOutput": "5",
+      "description": "Write a Java program to count how many vowels (a, e, i, o, u) are in a given string.",
+      "explanation": "'education' contains e, u, a, i, o which equals 5 vowels.",
+      "starterCode": "public class Solution {\n    public static void main(String[] args) {\n        String str = \"education\";\n        int count = 0;\n        // Write your Java code here\n        \n\n    }\n}",
+      "hint": "Iterate chars in str: if (\"aeiouAEIOU\".indexOf(ch) != -1) count++;",
+      "solution": "public class Solution {\n    public static void main(String[] args) {\n        String str = \"education\";\n        int count = 0;\n        for (char ch : str.toCharArray()) {\n            if (\"aeiouAEIOU\".indexOf(ch) != -1) {\n                count++;\n            }\n        }\n        System.out.println(count);\n    }\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "education",
+          "output": "5"
+        },
+        {
+          "caseNum": 2,
+          "input": "hello world",
+          "output": "3"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 9,
+      "title": "9. Generate the Fibonacci sequence up to n terms",
+      "shortTitle": "Generate the Fibonacci sequence up to n terms",
+      "difficulty": "Easy",
+      "topic": "Loops",
+      "requiredInput": "5",
+      "expectedOutput": "0 1 1 2 3 ",
+      "description": "Write a Java program to generate and print the first n terms of the Fibonacci sequence, separated by spaces.",
+      "explanation": "First 5 Fibonacci numbers: 0, 1, 1, 2, 3.",
+      "starterCode": "public class Solution {\n    public static void main(String[] args) {\n        int n = 5;\n        // Write your Java code here\n        \n\n    }\n}",
+      "hint": "Start with a = 0, b = 1. In a loop of n iterations: print a + \" \", then next = a + b; a = b; b = next;",
+      "solution": "public class Solution {\n    public static void main(String[] args) {\n        int n = 5;\n        int a = 0, b = 1;\n        for (int i = 0; i < n; i++) {\n            System.out.print(a + \" \");\n            int next = a + b;\n            a = b;\n            b = next;\n        }\n        System.out.println();\n    }\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "5",
+          "output": "0 1 1 2 3 "
+        },
+        {
+          "caseNum": 2,
+          "input": "6",
+          "output": "0 1 1 2 3 5 "
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 10,
+      "title": "10. Find the second largest number in a list",
+      "shortTitle": "Find the second largest number in a list",
+      "difficulty": "Easy",
+      "topic": "Arrays",
+      "requiredInput": "[4, 3, 1, 2]",
+      "expectedOutput": "3",
+      "description": "Write a Java program to find the second largest integer in a given array.",
+      "explanation": "In [4, 3, 1, 2], the largest is 4 and second largest is 3.",
+      "starterCode": "import java.util.Arrays;\n\npublic class Solution {\n    public static void main(String[] args) {\n        int[] arr = {4, 3, 1, 2};\n        // Write your Java code here\n        \n\n    }\n}",
+      "hint": "Sort the array using Arrays.sort(arr); and print arr[arr.length - 2].",
+      "solution": "import java.util.Arrays;\n\npublic class Solution {\n    public static void main(String[] args) {\n        int[] arr = {4, 3, 1, 2};\n        Arrays.sort(arr);\n        System.out.println(arr[arr.length - 2]);\n    }\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "[4, 3, 1, 2]",
+          "output": "3"
+        },
+        {
+          "caseNum": 2,
+          "input": "[10, 5, 20, 15]",
+          "output": "15"
+        }
+      ],
+      "solved": false
+    }
+  ],
+  "cCodingQuestions": [
+    {
+      "id": 1,
+      "title": "1. Calculate the area of a circle.",
+      "shortTitle": "Calculate the area of a circle",
+      "difficulty": "Easy",
+      "topic": "Basic",
+      "requiredInput": "radius = 5",
+      "expectedOutput": "Area = 78.54",
+      "description": "Write a C program to calculate the area of a circle with a given radius.<br><br>Formula: <code>Area = 3.14159 * radius * radius</code>. Print the area formatted to 2 decimal places.",
+      "explanation": "For radius = 5, Area = 3.14159 * 5 * 5 = 78.54.",
+      "starterCode": "#include <stdio.h>\n\nint main() {\n    float radius = 5.0;\n    float area;\n    // Write your C code here\n    \n\n    return 0;\n}",
+      "hint": "Area of a circle is calculated as (3.14159 * radius * radius). Use printf(\"Area = %.2f\\n\", area);",
+      "solution": "#include <stdio.h>\n\nint main() {\n    float radius = 5.0;\n    float area = 3.14159 * radius * radius;\n    printf(\"Area = %.2f\\n\", area);\n    return 0;\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "radius = 5",
+          "output": "Area = 78.54"
+        },
+        {
+          "caseNum": 2,
+          "input": "radius = 7",
+          "output": "Area = 153.94"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 2,
+      "title": "2. Calculate the perimeter of a rectangle.",
+      "shortTitle": "Calculate the perimeter of a rectangle",
+      "difficulty": "Easy",
+      "topic": "Basic",
+      "requiredInput": "length = 10, width = 5",
+      "expectedOutput": "Perimeter = 30",
+      "description": "Write a C program to calculate the perimeter of a rectangle.<br><br>Formula: <code>Perimeter = 2 * (length + width)</code>.",
+      "explanation": "For length = 10 and width = 5, Perimeter = 2 * (10 + 5) = 30.",
+      "starterCode": "#include <stdio.h>\n\nint main() {\n    int length = 10, width = 5;\n    int perimeter;\n    // Write your C code here\n    \n\n    return 0;\n}",
+      "hint": "Compute perimeter = 2 * (length + width); and print with printf(\"Perimeter = %d\\n\", perimeter);",
+      "solution": "#include <stdio.h>\n\nint main() {\n    int length = 10, width = 5;\n    int perimeter = 2 * (length + width);\n    printf(\"Perimeter = %d\\n\", perimeter);\n    return 0;\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "length = 10, width = 5",
+          "output": "Perimeter = 30"
+        },
+        {
+          "caseNum": 2,
+          "input": "length = 15, width = 8",
+          "output": "Perimeter = 46"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 3,
+      "title": "3. Calculate the average of three numbers.",
+      "shortTitle": "Calculate the average of three numbers",
+      "difficulty": "Easy",
+      "topic": "Basic",
+      "requiredInput": "num1 = 7, num2 = 13, num3 = 19",
+      "expectedOutput": "Average = 13.0",
+      "description": "Write a C program to compute the average of three integers.<br><br>Average = <code>(num1 + num2 + num3) / 3.0</code>. Print formatted to 1 decimal place.",
+      "explanation": "(7 + 13 + 19) / 3.0 = 39 / 3.0 = 13.0.",
+      "starterCode": "#include <stdio.h>\n\nint main() {\n    int num1 = 7, num2 = 13, num3 = 19;\n    float average;\n    // Write your C code here\n    \n\n    return 0;\n}",
+      "hint": "Divide by 3.0 (floating point) rather than 3 to avoid integer truncation. Use printf(\"Average = %.1f\\n\", average);",
+      "solution": "#include <stdio.h>\n\nint main() {\n    int num1 = 7, num2 = 13, num3 = 19;\n    float average = (num1 + num2 + num3) / 3.0;\n    printf(\"Average = %.1f\\n\", average);\n    return 0;\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "num1 = 7, num2 = 13, num3 = 19",
+          "output": "Average = 13.0"
+        },
+        {
+          "caseNum": 2,
+          "input": "num1 = 10, num2 = 20, num3 = 30",
+          "output": "Average = 20.0"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 4,
+      "title": "4. Check if a number is even or odd.",
+      "shortTitle": "Check if a number is even or odd",
+      "difficulty": "Easy",
+      "topic": "Conditional",
+      "requiredInput": "number = 42",
+      "expectedOutput": "Even",
+      "description": "Write a C program to check whether a given integer is even or odd.<br><br>If divisible by 2 with no remainder, print <code>Even</code>, otherwise print <code>Odd</code>.",
+      "explanation": "42 % 2 == 0, so it is Even.",
+      "starterCode": "#include <stdio.h>\n\nint main() {\n    int number = 42;\n    // Write your C code here\n    \n\n    return 0;\n}",
+      "hint": "Use conditional check: if (number % 2 == 0) printf(\"Even\\n\"); else printf(\"Odd\\n\");",
+      "solution": "#include <stdio.h>\n\nint main() {\n    int number = 42;\n    if (number % 2 == 0) {\n        printf(\"Even\\n\");\n    } else {\n        printf(\"Odd\\n\");\n    }\n    return 0;\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "number = 42",
+          "output": "Even"
+        },
+        {
+          "caseNum": 2,
+          "input": "number = 15",
+          "output": "Odd"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 5,
+      "title": "5. Find the larger of two numbers.",
+      "shortTitle": "Find the larger of two numbers",
+      "difficulty": "Easy",
+      "topic": "Conditional",
+      "requiredInput": "num1 = 5, num2 = 10",
+      "expectedOutput": "Larger number = 10",
+      "description": "Write a C program to determine which of two numbers is greater and display the result.",
+      "explanation": "Between 5 and 10, 10 is the greater value.",
+      "starterCode": "#include <stdio.h>\n\nint main() {\n    int num1 = 5, num2 = 10;\n    // Write your C code here\n    \n\n    return 0;\n}",
+      "hint": "Use an if-else statement or ternary operator: (num1 > num2) ? num1 : num2;",
+      "solution": "#include <stdio.h>\n\nint main() {\n    int num1 = 5, num2 = 10;\n    int larger = (num1 > num2) ? num1 : num2;\n    printf(\"Larger number = %d\\n\", larger);\n    return 0;\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "num1 = 5, num2 = 10",
+          "output": "Larger number = 10"
+        },
+        {
+          "caseNum": 2,
+          "input": "num1 = 25, num2 = 14",
+          "output": "Larger number = 25"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 6,
+      "title": "6. Find the factorial of a number.",
+      "shortTitle": "Find the factorial of a number",
+      "difficulty": "Easy",
+      "topic": "Loops",
+      "requiredInput": "number = 5",
+      "expectedOutput": "Factorial = 120",
+      "description": "Write a C program to calculate the factorial of a positive integer (n! = 1 * 2 * ... * n).",
+      "explanation": "5! = 1 * 2 * 3 * 4 * 5 = 120.",
+      "starterCode": "#include <stdio.h>\n\nint main() {\n    int number = 5;\n    long long fact = 1;\n    // Write your C code here\n    \n\n    return 0;\n}",
+      "hint": "Initialize fact = 1, then loop from i = 1 to number and multiply fact *= i.",
+      "solution": "#include <stdio.h>\n\nint main() {\n    int number = 5;\n    long long fact = 1;\n    for (int i = 1; i <= number; i++) {\n        fact *= i;\n    }\n    printf(\"Factorial = %lld\\n\", fact);\n    return 0;\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "number = 5",
+          "output": "Factorial = 120"
+        },
+        {
+          "caseNum": 2,
+          "input": "number = 6",
+          "output": "Factorial = 720"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 7,
+      "title": "7. Reverse a three-digit number.",
+      "shortTitle": "Reverse a three-digit number",
+      "difficulty": "Easy",
+      "topic": "Loops",
+      "requiredInput": "number = 123",
+      "expectedOutput": "Reversed = 321",
+      "description": "Write a C program that reverses the digits of a three-digit integer.",
+      "explanation": "123 reversed becomes 321.",
+      "starterCode": "#include <stdio.h>\n\nint main() {\n    int number = 123;\n    int reversed = 0;\n    // Write your C code here\n    \n\n    return 0;\n}",
+      "hint": "Extract each digit using (number % 10), add it to (reversed * 10), and divide number /= 10.",
+      "solution": "#include <stdio.h>\n\nint main() {\n    int number = 123;\n    int reversed = 0, temp = number;\n    while (temp != 0) {\n        reversed = reversed * 10 + (temp % 10);\n        temp /= 10;\n    }\n    printf(\"Reversed = %d\\n\", reversed);\n    return 0;\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "number = 123",
+          "output": "Reversed = 321"
+        },
+        {
+          "caseNum": 2,
+          "input": "number = 987",
+          "output": "Reversed = 789"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 8,
+      "title": "8. Find the sum of digits of a three-digit number.",
+      "shortTitle": "Find the sum of digits of a three-digit number",
+      "difficulty": "Easy",
+      "topic": "Math",
+      "requiredInput": "number = 345",
+      "expectedOutput": "Sum = 12",
+      "description": "Write a C program to calculate the sum of digits of a given three-digit integer.",
+      "explanation": "3 + 4 + 5 = 12.",
+      "starterCode": "#include <stdio.h>\n\nint main() {\n    int number = 345;\n    int sum = 0;\n    // Write your C code here\n    \n\n    return 0;\n}",
+      "hint": "Iterate while number > 0: sum += number % 10; number /= 10;",
+      "solution": "#include <stdio.h>\n\nint main() {\n    int number = 345;\n    int sum = 0, temp = number;\n    while (temp != 0) {\n        sum += temp % 10;\n        temp /= 10;\n    }\n    printf(\"Sum = %d\\n\", sum);\n    return 0;\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "number = 345",
+          "output": "Sum = 12"
+        },
+        {
+          "caseNum": 2,
+          "input": "number = 512",
+          "output": "Sum = 8"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 9,
+      "title": "9. Convert Celsius to Fahrenheit.",
+      "shortTitle": "Convert Celsius to Fahrenheit",
+      "difficulty": "Easy",
+      "topic": "Math",
+      "requiredInput": "celsius = 25",
+      "expectedOutput": "Fahrenheit = 77.0",
+      "description": "Write a C program to convert temperature from Celsius to Fahrenheit.<br><br>Formula: <code>Fahrenheit = (celsius * 9.0 / 5.0) + 32.0</code>.",
+      "explanation": "25 * (9/5) + 32 = 45 + 32 = 77.0.",
+      "starterCode": "#include <stdio.h>\n\nint main() {\n    float celsius = 25.0;\n    float fahrenheit;\n    // Write your C code here\n    \n\n    return 0;\n}",
+      "hint": "Use float division: (celsius * 9.0 / 5.0) + 32.0; and print with printf(\"Fahrenheit = %.1f\\n\", fahrenheit);",
+      "solution": "#include <stdio.h>\n\nint main() {\n    float celsius = 25.0;\n    float fahrenheit = (celsius * 9.0 / 5.0) + 32.0;\n    printf(\"Fahrenheit = %.1f\\n\", fahrenheit);\n    return 0;\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "celsius = 25",
+          "output": "Fahrenheit = 77.0"
+        },
+        {
+          "caseNum": 2,
+          "input": "celsius = 0",
+          "output": "Fahrenheit = 32.0"
+        }
+      ],
+      "solved": false
+    },
+    {
+      "id": 10,
+      "title": "10. Find the smallest of three numbers.",
+      "shortTitle": "Find the smallest of three numbers",
+      "difficulty": "Easy",
+      "topic": "Conditional",
+      "requiredInput": "a = 5, b = 3, c = 9",
+      "expectedOutput": "Smallest = 3",
+      "description": "Write a C program to determine the smallest value among three distinct integers.",
+      "explanation": "Among 5, 3, and 9, 3 is the minimum.",
+      "starterCode": "#include <stdio.h>\n\nint main() {\n    int a = 5, b = 3, c = 9;\n    int smallest;\n    // Write your C code here\n    \n\n    return 0;\n}",
+      "hint": "Check: if (a <= b && a <= c) smallest = a; else if (b <= c) smallest = b; else smallest = c;",
+      "solution": "#include <stdio.h>\n\nint main() {\n    int a = 5, b = 3, c = 9;\n    int smallest = (a <= b && a <= c) ? a : (b <= c ? b : c);\n    printf(\"Smallest = %d\\n\", smallest);\n    return 0;\n}",
+      "testCases": [
+        {
+          "caseNum": 1,
+          "input": "a = 5, b = 3, c = 9",
+          "output": "Smallest = 3"
+        },
+        {
+          "caseNum": 2,
+          "input": "a = 18, b = 25, c = 12",
+          "output": "Smallest = 12"
+        }
+      ],
+      "solved": false
+    }
+  ],
+  "pythonInterviewQuestions": [
+    {
+      "id": 1,
+      "title": "Check Even or Odd",
+      "question": "Write a Python program to check if a given number is even or odd using the modulo operator.",
+      "concept": "The solution checks if the number is divisible by 2 using the modulo operator (%). If the remainder is 0, the number is even; otherwise, it's odd.",
+      "code": "n = int(input(\"Enter a number: \"))\n\nif n % 2 == 0:\n    print(\"Even\")\nelse:\n    print(\"Odd\")",
+      "output": "Enter a number: 4\nEven",
+      "category": "Basics"
+    },
+    {
+      "id": 2,
+      "title": "Find Largest of 3 Numbers",
+      "question": "Write a Python program to find the maximum of three numbers using comparison operators and conditional statements.",
+      "concept": "The solution compares three numbers using logical 'and' with if-elif-else statements to determine the maximum value.",
+      "code": "a = int(input(\"Enter a: \"))\nb = int(input(\"Enter b: \"))\nc = int(input(\"Enter c: \"))\n\nif a >= b and a >= c:\n    print(\"Largest =\", a)\nelif b >= a and b >= c:\n    print(\"Largest =\", b)\nelse:\n    print(\"Largest =\", c)",
+      "output": "Enter a: 10\nEnter b: 25\nEnter c: 15\nLargest = 25",
+      "category": "Basics"
+    },
+    {
+      "id": 3,
+      "title": "Check Prime Number",
+      "question": "Write a Python program to check whether a given integer is a prime number or not.",
+      "concept": "A prime number is greater than 1 and has no divisors other than 1 and itself. A for loop checks divisibility from 2 up to n-1 with a for-else construct.",
+      "code": "n = int(input(\"Enter a number: \"))\n\nif n <= 1:\n    print(\"Not Prime\")\nelse:\n    for i in range(2, n):\n        if n % i == 0:\n            print(\"Not Prime\")\n            break\n    else:\n        print(\"Prime\")",
+      "output": "Enter a number: 7\nPrime",
+      "category": "Numbers"
+    },
+    {
+      "id": 4,
+      "title": "Factorial of a Number",
+      "question": "Write a Python program to calculate the factorial of a given positive integer using a loop.",
+      "concept": "Factorial of n (n!) is the product of all positive integers less than or equal to n. We initialize fact = 1 and multiply iteratively in a for loop.",
+      "code": "n = int(input(\"Enter a number: \"))\nfact = 1\n\nfor i in range(1, n + 1):\n    fact = fact * i\n\nprint(\"Factorial =\", fact)",
+      "output": "Enter a number: 5\nFactorial = 120",
+      "category": "Numbers"
+    },
+    {
+      "id": 5,
+      "title": "Fibonacci Series",
+      "question": "Write a Python program to generate and print the Fibonacci sequence up to n terms.",
+      "concept": "Fibonacci series starts with 0 and 1, where each subsequent term is the sum of the previous two (a, b = b, a + b).",
+      "code": "n = int(input(\"Enter number of terms: \"))\n\na = 0\nb = 1\n\nfor i in range(n):\n    print(a, end=\" \")\n    a, b = b, a + b",
+      "output": "Enter number of terms: 6\n0 1 1 2 3 5 ",
+      "category": "Numbers"
+    },
+    {
+      "id": 6,
+      "title": "Reverse a Number",
+      "question": "Write a Python program to reverse the digits of an integer using arithmetic operations in a while loop.",
+      "concept": "We extract the last digit using modulo 10 (n % 10), append it to the reversed number (rev * 10 + digit), and truncate the last digit with integer division (n // 10).",
+      "code": "n = int(input(\"Enter a number: \"))\nrev = 0\n\nwhile n > 0:\n    digit = n % 10\n    rev = rev * 10 + digit\n    n = n // 10\n\nprint(\"Reverse =\", rev)",
+      "output": "Enter a number: 12345\nReverse = 54321",
+      "category": "Numbers"
+    },
+    {
+      "id": 7,
+      "title": "Check Palindrome",
+      "question": "Write a Python program to check whether a given input number/string is a palindrome using string slicing.",
+      "concept": "A palindrome reads the same backwards and forwards. Python's string slicing [::-1] easily reverses the string for direct comparison.",
+      "code": "n = input(\"Enter a number: \")\n\nif n == n[::-1]:\n    print(\"Palindrome\")\nelse:\n    print(\"Not Palindrome\")",
+      "output": "Enter a number: 121\nPalindrome",
+      "category": "Strings"
+    },
+    {
+      "id": 8,
+      "title": "Find Sum and Average of List",
+      "question": "Write a Python program to calculate the total sum and average value of elements in a list.",
+      "concept": "Python's built-in sum() function calculates the total, and dividing by len() produces the arithmetic mean average.",
+      "code": "numbers = [10, 20, 30, 40, 50]\n\ntotal = sum(numbers)\naverage = total / len(numbers)\n\nprint(\"Sum =\", total)\nprint(\"Average =\", average)",
+      "output": "Sum = 150\nAverage = 30.0",
+      "category": "Lists"
+    },
+    {
+      "id": 9,
+      "title": "Count Vowels in a String",
+      "question": "Write a Python program to count the total number of vowels present in a given string.",
+      "concept": "Iterate through each character of the string and check if it exists in the vowel string 'aeiouAEIOU', incrementing a counter.",
+      "code": "s = input(\"Enter a string: \")\ncount = 0\n\nfor ch in s:\n    if ch in \"aeiouAEIOU\":\n        count += 1\n\nprint(\"Number of vowels =\", count)",
+      "output": "Enter a string: PrepRise\nNumber of vowels = 3",
+      "category": "Strings"
+    },
+    {
+      "id": 10,
+      "title": "Function to Find Factorial",
+      "question": "Write a reusable Python function that accepts an integer parameter and returns its factorial.",
+      "concept": "Encapsulating factorial logic inside a def factorial(n): function promotes code reusability and modular design.",
+      "code": "def factorial(n):\n    fact = 1\n\n    for i in range(1, n + 1):\n        fact = fact * i\n\n    return fact\n\nn = int(input(\"Enter a number: \"))\nprint(\"Factorial =\", factorial(n))",
+      "output": "Enter a number: 6\nFactorial = 720",
+      "category": "Functions"
+    },
+    {
+      "id": 11,
+      "title": "Check Positive, Negative or Zero",
+      "question": "Write a Python program to determine if an inputted number is positive, negative, or zero.",
+      "concept": "Using standard multi-way branching (if n > 0, elif n < 0, else), we verify the polarity of the input number.",
+      "code": "n = int(input(\"Enter a number: \"))\n\nif n > 0:\n    print(\"Positive\")\nelif n < 0:\n    print(\"Negative\")\nelse:\n    print(\"Zero\")",
+      "output": "Enter a number: -15\nNegative",
+      "category": "Basics"
+    },
+    {
+      "id": 12,
+      "title": "Find Sum of Digits",
+      "question": "Write a Python program to find the sum of all individual digits of a number using a while loop.",
+      "concept": "Continuously extract the last digit using n % 10, accumulate into sum, and remove the last digit with integer division n // 10.",
+      "code": "n = int(input(\"Enter a number: \"))\nsum = 0\n\nwhile n > 0:\n    digit = n % 10\n    sum = sum + digit\n    n = n // 10\n\nprint(\"Sum of digits =\", sum)",
+      "output": "Enter a number: 456\nSum of digits = 15",
+      "category": "Numbers"
+    },
+    {
+      "id": 13,
+      "title": "Check Armstrong Number",
+      "question": "Write a Python program to check whether a given 3-digit number is an Armstrong number.",
+      "concept": "An Armstrong number (e.g. 153) equals the sum of its digits raised to the power of the number of digits (1³ + 5³ + 3³ = 153).",
+      "code": "n = int(input(\"Enter a number: \"))\ntemp = n\nsum = 0\n\nwhile temp > 0:\n    digit = temp % 10\n    sum = sum + digit ** 3\n    temp = temp // 10\n\nif sum == n:\n    print(\"Armstrong Number\")\nelse:\n    print(\"Not Armstrong Number\")",
+      "output": "Enter a number: 153\nArmstrong Number",
+      "category": "Numbers"
+    },
+    {
+      "id": 14,
+      "title": "Multiplication Table",
+      "question": "Write a Python program to print the multiplication table of a given number from 1 to 10.",
+      "concept": "A simple for loop iterating range(1, 11) multiplies the base number by the loop index and prints each formatted line.",
+      "code": "n = int(input(\"Enter a number: \"))\n\nfor i in range(1, 11):\n    print(n, \"x\", i, \"=\", n * i)",
+      "output": "Enter a number: 5\n5 x 1 = 5\n5 x 2 = 10\n...\n5 x 10 = 50",
+      "category": "Basics"
+    },
+    {
+      "id": 15,
+      "title": "Find Largest Element in a List",
+      "question": "Write a Python program to find the largest element in a list without using the built-in max() function.",
+      "concept": "Initialize largest = numbers[0], iterate through the list, and update largest whenever a greater element is encountered.",
+      "code": "numbers = [10, 25, 5, 40, 15]\n\nlargest = numbers[0]\n\nfor n in numbers:\n    if n > largest:\n        largest = n\n\nprint(\"Largest =\", largest)",
+      "output": "Largest = 40",
+      "category": "Lists"
+    },
+    {
+      "id": 16,
+      "title": "Find Smallest Element in a List",
+      "question": "Write a Python program to find the smallest element in a list without using the built-in min() function.",
+      "concept": "Initialize smallest = numbers[0], iterate through all items, and update smallest whenever a smaller value is found.",
+      "code": "numbers = [10, 25, 5, 40, 15]\n\nsmallest = numbers[0]\n\nfor n in numbers:\n    if n < smallest:\n        smallest = n\n\nprint(\"Smallest =\", smallest)",
+      "output": "Smallest = 5",
+      "category": "Lists"
+    },
+    {
+      "id": 17,
+      "title": "Count Even and Odd Numbers in a List",
+      "question": "Write a Python program to count the number of even and odd integers in a given list.",
+      "concept": "Iterate over the list elements, using n % 2 == 0 to identify and count even values versus odd values.",
+      "code": "numbers = [10, 15, 20, 25, 30, 35]\n\neven = 0\nodd = 0\n\nfor n in numbers:\n    if n % 2 == 0:\n        even += 1\n    else:\n        odd += 1\n\nprint(\"Even numbers =\", even)\nprint(\"Odd numbers =\", odd)",
+      "output": "Even numbers = 3\nOdd numbers = 3",
+      "category": "Lists"
+    },
+    {
+      "id": 18,
+      "title": "Remove Duplicate Elements from List",
+      "question": "Write a Python program to remove duplicate elements from a list while preserving original order.",
+      "concept": "Iterate through the list and append elements to a new unique list only if they have not yet been added (if n not in unique:).",
+      "code": "numbers = [1, 2, 2, 3, 4, 4, 5]\n\nunique = []\n\nfor n in numbers:\n    if n not in unique:\n        unique.append(n)\n\nprint(\"List without duplicates =\", unique)",
+      "output": "List without duplicates = [1, 2, 3, 4, 5]",
+      "category": "Lists"
+    },
+    {
+      "id": 19,
+      "title": "Count Frequency of Characters",
+      "question": "Write a Python program to count the frequency of each character in a given string using a dictionary.",
+      "concept": "A dictionary stores each character as a key with its occurrence count as value, incrementing upon repeated encounters.",
+      "code": "s = input(\"Enter a string: \")\n\nfrequency = {}\n\nfor ch in s:\n    if ch in frequency:\n        frequency[ch] += 1\n    else:\n        frequency[ch] = 1\n\nprint(frequency)",
+      "output": "Enter a string: hello\n{'h': 1, 'e': 1, 'l': 2, 'o': 1}",
+      "category": "Strings"
+    },
+    {
+      "id": 20,
+      "title": "Simple Calculator Using Function",
+      "question": "Write a Python program creating a calculator function that performs addition, subtraction, multiplication, or division based on user input.",
+      "concept": "The function calculator(a, b, op) evaluates the operator string with an if-elif cascade and returns the calculated arithmetic result.",
+      "code": "def calculator(a, b, op):\n    if op == '+':\n        return a + b\n    elif op == '-':\n        return a - b\n    elif op == '*':\n        return a * b\n    elif op == '/':\n        return a / b\n    else:\n        return \"Invalid operator\"\n\na = float(input(\"Enter first number: \"))\nb = float(input(\"Enter second number: \"))\nop = input(\"Enter operator (+, -, *, /): \")\n\nprint(\"Result =\", calculator(a, b, op))",
+      "output": "Enter first number: 10\nEnter second number: 4\nEnter operator (+, -, *, /): *\nResult = 40.0",
+      "category": "Functions"
+    },
+    {
+      "id": 21,
+      "title": "Reverse a String",
+      "question": "Write a Python program to reverse a string using extended slicing syntax.",
+      "concept": "Extended slice step -1 (s[::-1]) steps backwards through the string, returning the full reversed string in O(n) time.",
+      "code": "s = input(\"Enter a string: \")\n\nreverse = s[::-1]\n\nprint(\"Reversed string =\", reverse)",
+      "output": "Enter a string: Python\nReversed string = nohtyP",
+      "category": "Strings"
+    },
+    {
+      "id": 22,
+      "title": "Check Palindrome String",
+      "question": "Write a Python program to verify if a given string reads the same forwards and backwards.",
+      "concept": "Compare the original string directly with its reversed copy s[::-1]. If equal, it is declared a palindrome.",
+      "code": "s = input(\"Enter a string: \")\n\nif s == s[::-1]:\n    print(\"Palindrome\")\nelse:\n    print(\"Not Palindrome\")",
+      "output": "Enter a string: radar\nPalindrome",
+      "category": "Strings"
+    },
+    {
+      "id": 23,
+      "title": "Find Maximum and Minimum in Dictionary",
+      "question": "Write a Python program to extract the highest and lowest values stored in a dictionary.",
+      "concept": "marks.values() extracts the collection of numerical values, and max() / min() return the extreme values.",
+      "code": "marks = {\n    \"Maths\": 85,\n    \"Python\": 92,\n    \"Java\": 78,\n    \"DBMS\": 88\n}\n\nprint(\"Maximum =\", max(marks.values()))\nprint(\"Minimum =\", min(marks.values()))",
+      "output": "Maximum = 92\nMinimum = 78",
+      "category": "Lists"
+    },
+    {
+      "id": 24,
+      "title": "Find Common Elements Using Sets",
+      "question": "Write a Python program to find common elements between two sets using the intersection method.",
+      "concept": "The .intersection() method (or & operator) compares two set objects and returns a new set containing only shared elements.",
+      "code": "set1 = {1, 2, 3, 4, 5}\nset2 = {4, 5, 6, 7, 8}\n\ncommon = set1.intersection(set2)\n\nprint(\"Common elements =\", common)",
+      "output": "Common elements = {4, 5}",
+      "category": "Basics"
+    },
+    {
+      "id": 25,
+      "title": "Lambda Function to Find Square",
+      "question": "Write a Python program using an anonymous lambda function to calculate the square of a number.",
+      "concept": "A lambda expression lambda x: x * x defines a concise, single-expression anonymous function taking argument x and returning its square.",
+      "code": "square = lambda x: x * x\n\nn = int(input(\"Enter a number: \"))\n\nprint(\"Square =\", square(n))",
+      "output": "Enter a number: 9\nSquare = 81",
+      "category": "Functions"
+    }
+  ],
+  "javaInterviewQuestions": [
+    {
+      "id": 1,
+      "title": "1. Even or Odd",
+      "question": "Write a Java program to check whether a given number is even or odd.",
+      "category": "Basics",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter a number: \");\n        int n = sc.nextInt();\n\n        if (n % 2 == 0)\n            System.out.println(\"Even\");\n        else\n            System.out.println(\"Odd\");\n    }\n}",
+      "output": "Enter a number: 4\nEven"
+    },
+    {
+      "id": 2,
+      "title": "2. Largest of Three Numbers",
+      "question": "Write a Java program to find the largest among three numbers.",
+      "category": "Basics",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter three numbers: \");\n        int a = sc.nextInt();\n        int b = sc.nextInt();\n        int c = sc.nextInt();\n\n        if (a >= b && a >= c)\n            System.out.println(\"Largest = \" + a);\n        else if (b >= a && b >= c)\n            System.out.println(\"Largest = \" + b);\n        else\n            System.out.println(\"Largest = \" + c);\n    }\n}",
+      "output": "Enter three numbers: 10 20 15\nLargest = 20"
+    },
+    {
+      "id": 3,
+      "title": "3. Prime Number",
+      "question": "Write a Java program to check whether a number is prime.",
+      "category": "Basics",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter a number: \");\n        int n = sc.nextInt();\n\n        boolean prime = true;\n\n        if (n <= 1)\n            prime = false;\n\n        for (int i = 2; i < n; i++) {\n            if (n % i == 0) {\n                prime = false;\n                break;\n            }\n        }\n\n        if (prime)\n            System.out.println(\"Prime\");\n        else\n            System.out.println(\"Not Prime\");\n    }\n}",
+      "output": "Enter a number: 7\nPrime"
+    },
+    {
+      "id": 4,
+      "title": "4. Factorial",
+      "question": "Write a Java program to find the factorial of a number.",
+      "category": "Basics",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter a number: \");\n        int n = sc.nextInt();\n\n        int fact = 1;\n\n        for (int i = 1; i <= n; i++) {\n            fact = fact * i;\n        }\n\n        System.out.println(\"Factorial = \" + fact);\n    }\n}",
+      "output": "Enter a number: 5\nFactorial = 120"
+    },
+    {
+      "id": 5,
+      "title": "5. Fibonacci Series",
+      "question": "Write a Java program to generate Fibonacci series up to N terms.",
+      "category": "Basics",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter number of terms: \");\n        int n = sc.nextInt();\n\n        int a = 0;\n        int b = 1;\n\n        for (int i = 1; i <= n; i++) {\n            System.out.print(a + \" \");\n\n            int c = a + b;\n            a = b;\n            b = c;\n        }\n    }\n}",
+      "output": "Enter number of terms: 5\n0 1 1 2 3 "
+    },
+    {
+      "id": 6,
+      "title": "6. Palindrome Number",
+      "question": "Write a Java program to check whether a number is a palindrome.",
+      "category": "Numbers",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter a number: \");\n        int n = sc.nextInt();\n\n        int temp = n;\n        int reverse = 0;\n\n        while (n != 0) {\n            int digit = n % 10;\n            reverse = reverse * 10 + digit;\n            n = n / 10;\n        }\n\n        if (temp == reverse)\n            System.out.println(\"Palindrome\");\n        else\n            System.out.println(\"Not Palindrome\");\n    }\n}",
+      "output": "Enter a number: 121\nPalindrome"
+    },
+    {
+      "id": 7,
+      "title": "7. Armstrong Number",
+      "question": "Write a Java program to check whether a number is an Armstrong number.",
+      "category": "Numbers",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter a number: \");\n        int n = sc.nextInt();\n\n        int temp = n;\n        int sum = 0;\n\n        while (temp != 0) {\n            int digit = temp % 10;\n            sum = sum + digit * digit * digit;\n            temp = temp / 10;\n        }\n\n        if (sum == n)\n            System.out.println(\"Armstrong Number\");\n        else\n            System.out.println(\"Not Armstrong Number\");\n    }\n}",
+      "output": "Enter a number: 153\nArmstrong Number"
+    },
+    {
+      "id": 8,
+      "title": "8. Reverse a Number",
+      "question": "Write a Java program to reverse a given number.",
+      "category": "Numbers",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter a number: \");\n        int n = sc.nextInt();\n\n        int reverse = 0;\n\n        while (n != 0) {\n            int digit = n % 10;\n            reverse = reverse * 10 + digit;\n            n = n / 10;\n        }\n\n        System.out.println(\"Reverse = \" + reverse);\n    }\n}",
+      "output": "Enter a number: 1234\nReverse = 4321"
+    },
+    {
+      "id": 9,
+      "title": "9. Sum of Digits",
+      "question": "Write a Java program to find the sum of digits of a number.",
+      "category": "Numbers",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter a number: \");\n        int n = sc.nextInt();\n\n        int sum = 0;\n\n        while (n != 0) {\n            int digit = n % 10;\n            sum = sum + digit;\n            n = n / 10;\n        }\n\n        System.out.println(\"Sum = \" + sum);\n    }\n}",
+      "output": "Enter a number: 123\nSum = 6"
+    },
+    {
+      "id": 10,
+      "title": "10. Multiplication Table",
+      "question": "Write a Java program to print the multiplication table of a given number.",
+      "category": "Numbers",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter a number: \");\n        int n = sc.nextInt();\n\n        for (int i = 1; i <= 10; i++) {\n            System.out.println(n + \" x \" + i + \" = \" + (n * i));\n        }\n    }\n}",
+      "output": "Enter a number: 5\n5 x 1 = 5\n5 x 2 = 10\n5 x 3 = 15\n5 x 4 = 20\n5 x 5 = 25\n5 x 6 = 30\n5 x 7 = 35\n5 x 8 = 40\n5 x 9 = 45\n5 x 10 = 50"
+    },
+    {
+      "id": 11,
+      "title": "11. Largest Element in Array",
+      "question": "Write a Java program to find the largest element in an array.",
+      "category": "Array",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter size: \");\n        int n = sc.nextInt();\n\n        int[] a = new int[n];\n\n        System.out.println(\"Enter elements:\");\n\n        for (int i = 0; i < n; i++) {\n            a[i] = sc.nextInt();\n        }\n\n        int largest = a[0];\n\n        for (int i = 1; i < n; i++) {\n            if (a[i] > largest)\n                largest = a[i];\n        }\n\n        System.out.println(\"Largest = \" + largest);\n    }\n}",
+      "output": "Enter size: 3\nEnter elements:\n5 2 9\nLargest = 9"
+    },
+    {
+      "id": 12,
+      "title": "12. Sort Array",
+      "question": "Write a Java program to sort an array in ascending order.",
+      "category": "Array",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter size: \");\n        int n = sc.nextInt();\n\n        int[] a = new int[n];\n\n        System.out.println(\"Enter elements:\");\n\n        for (int i = 0; i < n; i++)\n            a[i] = sc.nextInt();\n\n        for (int i = 0; i < n - 1; i++) {\n            for (int j = i + 1; j < n; j++) {\n\n                if (a[i] > a[j]) {\n                    int temp = a[i];\n                    a[i] = a[j];\n                    a[j] = temp;\n                }\n            }\n        }\n\n        System.out.println(\"Sorted Array:\");\n\n        for (int i = 0; i < n; i++)\n            System.out.print(a[i] + \" \");\n    }\n}",
+      "output": "Enter size: 4\nEnter elements:\n4 1 3 2\nSorted Array:\n1 2 3 4 "
+    },
+    {
+      "id": 13,
+      "title": "13. Linear Search",
+      "question": "Write a Java program to search an element in an array using linear search.",
+      "category": "Array",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter size: \");\n        int n = sc.nextInt();\n\n        int[] a = new int[n];\n\n        for (int i = 0; i < n; i++)\n            a[i] = sc.nextInt();\n\n        System.out.print(\"Enter element to search: \");\n        int key = sc.nextInt();\n\n        boolean found = false;\n\n        for (int i = 0; i < n; i++) {\n            if (a[i] == key) {\n                System.out.println(\"Element found at position \" + (i + 1));\n                found = true;\n                break;\n            }\n        }\n\n        if (!found)\n            System.out.println(\"Element not found\");\n    }\n}",
+      "output": "Enter size: 3\n10 20 30\nEnter element to search: 20\nElement found at position 2"
+    },
+    {
+      "id": 14,
+      "title": "14. Matrix Addition",
+      "question": "Write a Java program to add two matrices.",
+      "category": "Array",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter rows: \");\n        int r = sc.nextInt();\n\n        System.out.print(\"Enter columns: \");\n        int c = sc.nextInt();\n\n        int[][] a = new int[r][c];\n        int[][] b = new int[r][c];\n        int[][] sum = new int[r][c];\n\n        System.out.println(\"Enter first matrix:\");\n\n        for (int i = 0; i < r; i++)\n            for (int j = 0; j < c; j++)\n                a[i][j] = sc.nextInt();\n\n        System.out.println(\"Enter second matrix:\");\n\n        for (int i = 0; i < r; i++)\n            for (int j = 0; j < c; j++)\n                b[i][j] = sc.nextInt();\n\n        for (int i = 0; i < r; i++)\n            for (int j = 0; j < c; j++)\n                sum[i][j] = a[i][j] + b[i][j];\n\n        System.out.println(\"Result:\");\n\n        for (int i = 0; i < r; i++) {\n            for (int j = 0; j < c; j++)\n                System.out.print(sum[i][j] + \" \");\n\n            System.out.println();\n        }\n    }\n}",
+      "output": "Enter rows: 2\nEnter columns: 2\nEnter first matrix:\n1 2\n3 4\nEnter second matrix:\n5 6\n7 8\nResult:\n6 8 \n10 12 "
+    },
+    {
+      "id": 15,
+      "title": "15. Reverse a String",
+      "question": "Write a Java program to reverse a string without using a built-in reverse method.",
+      "category": "Strings",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter a string: \");\n        String str = sc.nextLine();\n\n        String reverse = \"\";\n\n        for (int i = str.length() - 1; i >= 0; i--) {\n            reverse = reverse + str.charAt(i);\n        }\n\n        System.out.println(\"Reverse = \" + reverse);\n    }\n}",
+      "output": "Enter a string: hello\nReverse = olleh"
+    },
+    {
+      "id": 16,
+      "title": "16. String Palindrome",
+      "question": "Write a Java program to check whether a string is a palindrome.",
+      "category": "Strings",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter a string: \");\n        String str = sc.nextLine();\n\n        String reverse = \"\";\n\n        for (int i = str.length() - 1; i >= 0; i--) {\n            reverse = reverse + str.charAt(i);\n        }\n\n        if (str.equals(reverse))\n            System.out.println(\"Palindrome\");\n        else\n            System.out.println(\"Not Palindrome\");\n    }\n}",
+      "output": "Enter a string: madam\nPalindrome"
+    },
+    {
+      "id": 17,
+      "title": "17. Count Vowels and Consonants",
+      "question": "Write a Java program to count vowels and consonants in a string.",
+      "category": "Strings",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter a string: \");\n        String str = sc.nextLine();\n\n        int vowels = 0;\n        int consonants = 0;\n\n        str = str.toLowerCase();\n\n        for (int i = 0; i < str.length(); i++) {\n            char ch = str.charAt(i);\n\n            if (ch >= 'a' && ch <= 'z') {\n                if (ch == 'a' || ch == 'e' || ch == 'i' ||\n                    ch == 'o' || ch == 'u')\n                    vowels++;\n                else\n                    consonants++;\n            }\n        }\n\n        System.out.println(\"Vowels = \" + vowels);\n        System.out.println(\"Consonants = \" + consonants);\n    }\n}",
+      "output": "Enter a string: Java\nVowels = 2\nConsonants = 2"
+    },
+    {
+      "id": 18,
+      "title": "18. StringBuffer Operations",
+      "question": "Write a Java program to demonstrate StringBuffer operations such as append, insert, delete and reverse.",
+      "category": "Strings",
+      "code": "class Main {\n    public static void main(String[] args) {\n\n        StringBuffer sb = new StringBuffer(\"Hello\");\n\n        sb.append(\" Java\");\n        System.out.println(\"Append: \" + sb);\n\n        sb.insert(6, \"World \");\n        System.out.println(\"Insert: \" + sb);\n\n        sb.delete(6, 12);\n        System.out.println(\"Delete: \" + sb);\n\n        sb.reverse();\n        System.out.println(\"Reverse: \" + sb);\n    }\n}",
+      "output": "Append: Hello Java\nInsert: Hello World Java\nDelete: Hello Java\nReverse: avaJ olleH"
+    },
+    {
+      "id": 19,
+      "title": "19. Class and Object",
+      "question": "Write a Java program to create a Student class with roll number, name and marks and display the details.",
+      "category": "OOPs",
+      "code": "import java.util.*;\n\nclass Student {\n    int rollNo;\n    String name;\n    float marks;\n\n    void display() {\n        System.out.println(\"Roll No = \" + rollNo);\n        System.out.println(\"Name = \" + name);\n        System.out.println(\"Marks = \" + marks);\n    }\n}\n\nclass Main {\n    public static void main(String[] args) {\n\n        Student s = new Student();\n\n        s.rollNo = 101;\n        s.name = \"Dhanalakshmi\";\n        s.marks = 95.5f;\n\n        s.display();\n    }\n}",
+      "output": "Roll No = 101\nName = Dhanalakshmi\nMarks = 95.5"
+    },
+    {
+      "id": 20,
+      "title": "20. Constructor Overloading",
+      "question": "Write a Java program to demonstrate constructor overloading.",
+      "category": "OOPs",
+      "code": "class Student {\n\n    int rollNo;\n    String name;\n\n    Student() {\n        rollNo = 0;\n        name = \"Unknown\";\n    }\n\n    Student(int r) {\n        rollNo = r;\n        name = \"Unknown\";\n    }\n\n    Student(int r, String n) {\n        rollNo = r;\n        name = n;\n    }\n\n    void display() {\n        System.out.println(rollNo + \" \" + name);\n    }\n}\n\nclass Main {\n    public static void main(String[] args) {\n\n        Student s1 = new Student();\n        Student s2 = new Student(101);\n        Student s3 = new Student(102, \"Dhanalakshmi\");\n\n        s1.display();\n        s2.display();\n        s3.display();\n    }\n}",
+      "output": "0 Unknown\n101 Unknown\n102 Dhanalakshmi"
+    },
+    {
+      "id": 21,
+      "title": "21. Method Overloading",
+      "question": "Write a Java program to demonstrate method overloading.",
+      "category": "OOPs",
+      "code": "class Calculator {\n\n    int add(int a, int b) {\n        return a + b;\n    }\n\n    int add(int a, int b, int c) {\n        return a + b + c;\n    }\n\n    double add(double a, double b) {\n        return a + b;\n    }\n}\n\nclass Main {\n    public static void main(String[] args) {\n\n        Calculator c = new Calculator();\n\n        System.out.println(c.add(10, 20));\n        System.out.println(c.add(10, 20, 30));\n        System.out.println(c.add(10.5, 20.5));\n    }\n}",
+      "output": "30\n60\n31.0"
+    },
+    {
+      "id": 22,
+      "title": "22. Single Inheritance",
+      "question": "Write a Java program to demonstrate single inheritance using Employee and Manager.",
+      "category": "OOPs",
+      "code": "class Employee {\n\n    String name = \"Dhanalakshmi\";\n\n    void displayEmployee() {\n        System.out.println(\"Employee Name = \" + name);\n    }\n}\n\nclass Manager extends Employee {\n\n    void displayManager() {\n        System.out.println(\"Manager Class\");\n    }\n}\n\nclass Main {\n    public static void main(String[] args) {\n\n        Manager m = new Manager();\n\n        m.displayEmployee();\n        m.displayManager();\n    }\n}",
+      "output": "Employee Name = Dhanalakshmi\nManager Class"
+    },
+    {
+      "id": 23,
+      "title": "23. Method Overriding",
+      "question": "Write a Java program to demonstrate method overriding.",
+      "category": "OOPs",
+      "code": "class Animal {\n\n    void sound() {\n        System.out.println(\"Animal makes sound\");\n    }\n}\n\nclass Dog extends Animal {\n\n    @Override\n    void sound() {\n        System.out.println(\"Dog barks\");\n    }\n}\n\nclass Main {\n    public static void main(String[] args) {\n\n        Dog d = new Dog();\n\n        d.sound();\n    }\n}",
+      "output": "Dog barks"
+    },
+    {
+      "id": 24,
+      "title": "24. Division by Zero",
+      "question": "Write a Java program to handle division by zero using try, catch and finally.",
+      "category": "Exceptions",
+      "code": "import java.util.*;\n\nclass Main {\n    public static void main(String[] args) {\n\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Enter first number: \");\n        int a = sc.nextInt();\n\n        System.out.print(\"Enter second number: \");\n        int b = sc.nextInt();\n\n        try {\n            int result = a / b;\n            System.out.println(\"Result = \" + result);\n        }\n        catch (ArithmeticException e) {\n            System.out.println(\"Cannot divide by zero\");\n        }\n        finally {\n            System.out.println(\"Program completed\");\n        }\n    }\n}",
+      "output": "Enter first number: 10\nEnter second number: 0\nCannot divide by zero\nProgram completed"
+    },
+    {
+      "id": 25,
+      "title": "25. Create Thread Using Thread Class",
+      "question": "Write a Java program to create and execute a thread using the Thread class.",
+      "category": "Multithreading",
+      "code": "class MyThread extends Thread {\n\n    public void run() {\n\n        for (int i = 1; i <= 5; i++) {\n            System.out.println(\"Thread: \" + i);\n        }\n    }\n}\n\nclass Main {\n    public static void main(String[] args) {\n\n        MyThread t = new MyThread();\n\n        t.start();\n    }\n}",
+      "output": "Thread: 1\nThread: 2\nThread: 3\nThread: 4\nThread: 5"
+    }
+  ],
+  "cInterviewQuestions": [
+    {
+      "id": 2,
+      "title": "Find Largest of Three Numbers",
+      "question": "Write a C program to find the largest among three numbers.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int a, b, c;\n\n    printf(\"Enter three numbers: \");\n    scanf(\"%d %d %d\", &a, &b, &c);\n\n    if (a >= b && a >= c)\n        printf(\"Largest = %d\", a);\n    else if (b >= a && b >= c)\n        printf(\"Largest = %d\", b);\n    else\n        printf(\"Largest = %d\", c);\n\n    return 0;\n}",
+      "category": "Basics",
+      "output": "Enter three numbers: 10 25 15\nLargest = 25"
+    },
+    {
+      "id": 3,
+      "title": "Check Positive, Negative or Zero",
+      "question": "Write a C program to check whether a number is positive, negative, or zero.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int n;\n\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n\n    if (n > 0)\n        printf(\"Positive\");\n    else if (n < 0)\n        printf(\"Negative\");\n    else\n        printf(\"Zero\");\n\n    return 0;\n}",
+      "category": "Basics",
+      "output": "Enter a number: -5\nNegative"
+    },
+    {
+      "id": 4,
+      "title": "Check Prime Number",
+      "question": "Write a C program to check whether a given number is prime.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int n, i, flag = 0;\n\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n\n    if (n <= 1) {\n        printf(\"Not Prime\");\n        return 0;\n    }\n\n    for (i = 2; i < n; i++) {\n        if (n % i == 0) {\n            flag = 1;\n            break;\n        }\n    }\n\n    if (flag == 0)\n        printf(\"Prime\");\n    else\n        printf(\"Not Prime\");\n\n    return 0;\n}",
+      "category": "Basics",
+      "output": "Enter a number: 7\nPrime"
+    },
+    {
+      "id": 5,
+      "title": "Find Factorial",
+      "question": "Write a C program to find the factorial of a number.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int n, i;\n    long long fact = 1;\n\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n\n    for (i = 1; i <= n; i++)\n        fact = fact * i;\n\n    printf(\"Factorial = %lld\", fact);\n\n    return 0;\n}",
+      "category": "Basics",
+      "output": "Enter a number: 5\nFactorial = 120"
+    },
+    {
+      "id": 6,
+      "title": "Fibonacci Series",
+      "question": "Write a C program to print the Fibonacci series up to N terms.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int n, i;\n    int a = 0, b = 1, c;\n\n    printf(\"Enter number of terms: \");\n    scanf(\"%d\", &n);\n\n    for (i = 0; i < n; i++) {\n        printf(\"%d \", a);\n\n        c = a + b;\n        a = b;\n        b = c;\n    }\n\n    return 0;\n}",
+      "category": "Basics",
+      "output": "Enter number of terms: 5\n0 1 1 2 3 "
+    },
+    {
+      "id": 7,
+      "title": "Reverse a Number",
+      "question": "Write a C program to reverse a given number.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int n, digit, reverse = 0;\n\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n\n    while (n != 0) {\n        digit = n % 10;\n        reverse = reverse * 10 + digit;\n        n = n / 10;\n    }\n\n    printf(\"Reverse = %d\", reverse);\n\n    return 0;\n}",
+      "category": "Basics",
+      "output": "Enter a number: 123\nReverse = 321"
+    },
+    {
+      "id": 8,
+      "title": "Check Palindrome Number",
+      "question": "Write a C program to check whether a number is a palindrome.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int n, temp, digit, reverse = 0;\n\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n\n    temp = n;\n\n    while (n != 0) {\n        digit = n % 10;\n        reverse = reverse * 10 + digit;\n        n = n / 10;\n    }\n\n    if (temp == reverse)\n        printf(\"Palindrome\");\n    else\n        printf(\"Not Palindrome\");\n\n    return 0;\n}",
+      "category": "Basics",
+      "output": "Enter a number: 121\nPalindrome"
+    },
+    {
+      "id": 9,
+      "title": "Sum of Digits",
+      "question": "Write a C program to find the sum of digits of a number.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int n, digit, sum = 0;\n\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n\n    while (n != 0) {\n        digit = n % 10;\n        sum = sum + digit;\n        n = n / 10;\n    }\n\n    printf(\"Sum = %d\", sum);\n\n    return 0;\n}",
+      "category": "Basics",
+      "output": "Enter a number: 123\nSum = 6"
+    },
+    {
+      "id": 10,
+      "title": "Armstrong Number",
+      "question": "Write a C program to check whether a number is an Armstrong number.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int n, temp, digit, sum = 0;\n\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n\n    temp = n;\n\n    while (temp != 0) {\n        digit = temp % 10;\n        sum = sum + digit * digit * digit;\n        temp = temp / 10;\n    }\n\n    if (sum == n)\n        printf(\"Armstrong Number\");\n    else\n        printf(\"Not Armstrong Number\");\n\n    return 0;\n}",
+      "category": "Basics",
+      "output": "Enter a number: 153\nArmstrong Number"
+    },
+    {
+      "id": 11,
+      "title": "Find Largest Element in an Array",
+      "question": "Write a C program to find the largest element in an array.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int a[100], n, i, largest;\n\n    printf(\"Enter size: \");\n    scanf(\"%d\", &n);\n\n    printf(\"Enter elements: \");\n    for (i = 0; i < n; i++)\n        scanf(\"%d\", &a[i]);\n\n    largest = a[0];\n\n    for (i = 1; i < n; i++) {\n        if (a[i] > largest)\n            largest = a[i];\n    }\n\n    printf(\"Largest = %d\", largest);\n\n    return 0;\n}",
+      "category": "Array",
+      "output": "Enter size: 3\nEnter elements: 10 20 30\nLargest = 30"
+    },
+    {
+      "id": 12,
+      "title": "Find Smallest Element in an Array",
+      "question": "Write a C program to find the smallest element in an array.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int a[100], n, i, smallest;\n\n    printf(\"Enter size: \");\n    scanf(\"%d\", &n);\n\n    for (i = 0; i < n; i++)\n        scanf(\"%d\", &a[i]);\n\n    smallest = a[0];\n\n    for (i = 1; i < n; i++) {\n        if (a[i] < smallest)\n            smallest = a[i];\n    }\n\n    printf(\"Smallest = %d\", smallest);\n\n    return 0;\n}",
+      "category": "Array",
+      "output": "Enter size: 3\n10 20 30\nSmallest = 10"
+    },
+    {
+      "id": 13,
+      "title": "Sum of Array Elements",
+      "question": "Write a C program to find the sum of all elements in an array.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int a[100], n, i, sum = 0;\n\n    printf(\"Enter size: \");\n    scanf(\"%d\", &n);\n\n    for (i = 0; i < n; i++) {\n        scanf(\"%d\", &a[i]);\n        sum += a[i];\n    }\n\n    printf(\"Sum = %d\", sum);\n\n    return 0;\n}",
+      "category": "Array",
+      "output": "Enter size: 3\n1 2 3\nSum = 6"
+    },
+    {
+      "id": 14,
+      "title": "Sort Array in Ascending Order",
+      "question": "Write a C program to sort an array in ascending order.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int a[100], n, i, j, temp;\n\n    printf(\"Enter size: \");\n    scanf(\"%d\", &n);\n\n    for (i = 0; i < n; i++)\n        scanf(\"%d\", &a[i]);\n\n    for (i = 0; i < n - 1; i++) {\n        for (j = i + 1; j < n; j++) {\n            if (a[i] > a[j]) {\n                temp = a[i];\n                a[i] = a[j];\n                a[j] = temp;\n            }\n        }\n    }\n\n    printf(\"Sorted array: \");\n\n    for (i = 0; i < n; i++)\n        printf(\"%d \", a[i]);\n\n    return 0;\n}",
+      "category": "Array",
+      "output": "Enter size: 3\n3 1 2\nSorted array: 1 2 3 "
+    },
+    {
+      "id": 15,
+      "title": "Search an Element in an Array",
+      "question": "Write a C program to search for an element using linear search.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int a[100], n, i, key, found = 0;\n\n    printf(\"Enter size: \");\n    scanf(\"%d\", &n);\n\n    for (i = 0; i < n; i++)\n        scanf(\"%d\", &a[i]);\n\n    printf(\"Enter element to search: \");\n    scanf(\"%d\", &key);\n\n    for (i = 0; i < n; i++) {\n        if (a[i] == key) {\n            found = 1;\n            break;\n        }\n    }\n\n    if (found)\n        printf(\"Element found at position %d\", i + 1);\n    else\n        printf(\"Element not found\");\n\n    return 0;\n}",
+      "category": "Array",
+      "output": "Enter size: 3\n10 20 30\nEnter element to search: 20\nElement found at position 2"
+    },
+    {
+      "id": 16,
+      "title": "Find String Length",
+      "question": "Write a C program to find the length of a string without using strlen().",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    char str[100];\n    int i = 0;\n\n    printf(\"Enter a string: \");\n    scanf(\"%s\", str);\n\n    while (str[i] != '\u0000')\n        i++;\n\n    printf(\"Length = %d\", i);\n\n    return 0;\n}",
+      "category": "Strings",
+      "output": "Enter a string: Hello\nLength = 5"
+    },
+    {
+      "id": 17,
+      "title": "Reverse a String",
+      "question": "Write a C program to reverse a string.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    char str[100];\n    int i, len;\n\n    printf(\"Enter a string: \");\n    scanf(\"%s\", str);\n\n    len = strlen(str);\n\n    for (i = len - 1; i >= 0; i--)\n        printf(\"%c\", str[i]);\n\n    return 0;\n}",
+      "category": "Strings",
+      "output": "Enter a string: Hello\nolleH"
+    },
+    {
+      "id": 18,
+      "title": "Check Palindrome String",
+      "question": "Write a C program to check whether a string is a palindrome.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n#include <string.h>\n\nint main() {\n    char str[100];\n    int i, len, flag = 0;\n\n    printf(\"Enter a string: \");\n    scanf(\"%s\", str);\n\n    len = strlen(str);\n\n    for (i = 0; i < len / 2; i++) {\n        if (str[i] != str[len - i - 1]) {\n            flag = 1;\n            break;\n        }\n    }\n\n    if (flag == 0)\n        printf(\"Palindrome\");\n    else\n        printf(\"Not Palindrome\");\n\n    return 0;\n}",
+      "category": "Strings",
+      "output": "Enter a string: madam\nPalindrome"
+    },
+    {
+      "id": 19,
+      "title": "Factorial Using Function",
+      "question": "Write a C program to find factorial using a function.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint factorial(int n) {\n    int fact = 1;\n\n    for (int i = 1; i <= n; i++)\n        fact *= i;\n\n    return fact;\n}\n\nint main() {\n    int n;\n\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n\n    printf(\"Factorial = %d\", factorial(n));\n\n    return 0;\n}",
+      "category": "Functions and Recursion",
+      "output": "Enter a number: 5\nFactorial = 120"
+    },
+    {
+      "id": 20,
+      "title": "Factorial Using Recursion",
+      "question": "Write a C program to find factorial using recursion.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint factorial(int n) {\n    if (n == 0)\n        return 1;\n\n    return n * factorial(n - 1);\n}\n\nint main() {\n    int n;\n\n    printf(\"Enter a number: \");\n    scanf(\"%d\", &n);\n\n    printf(\"Factorial = %d\", factorial(n));\n\n    return 0;\n}",
+      "category": "Functions and Recursion",
+      "output": "Enter a number: 5\nFactorial = 120"
+    },
+    {
+      "id": 21,
+      "title": "Swap Two Numbers Using Pointers",
+      "question": "Write a C program to swap two numbers using pointers.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nvoid swap(int *a, int *b) {\n    int temp;\n\n    temp = *a;\n    *a = *b;\n    *b = temp;\n}\n\nint main() {\n    int a, b;\n\n    printf(\"Enter two numbers: \");\n    scanf(\"%d %d\", &a, &b);\n\n    swap(&a, &b);\n\n    printf(\"After swapping: %d %d\", a, b);\n\n    return 0;\n}",
+      "category": "Pointers",
+      "output": "Enter two numbers: 10 20\nAfter swapping: 20 10"
+    },
+    {
+      "id": 22,
+      "title": "Find Sum Using Pointers",
+      "question": "Write a C program to find the sum of two numbers using pointers.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int a, b;\n    int *p, *q;\n\n    printf(\"Enter two numbers: \");\n    scanf(\"%d %d\", &a, &b);\n\n    p = &a;\n    q = &b;\n\n    printf(\"Sum = %d\", *p + *q);\n\n    return 0;\n}",
+      "category": "Pointers",
+      "output": "Enter two numbers: 10 20\nSum = 30"
+    },
+    {
+      "id": 23,
+      "title": "Student Details Using Structure",
+      "question": "Write a C program to store and display student details using a structure.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nstruct Student {\n    int rollno;\n    char name[50];\n    float marks;\n};\n\nint main() {\n    struct Student s;\n\n    printf(\"Enter roll number: \");\n    scanf(\"%d\", &s.rollno);\n\n    printf(\"Enter name: \");\n    scanf(\"%s\", s.name);\n\n    printf(\"Enter marks: \");\n    scanf(\"%f\", &s.marks);\n\n    printf(\"\nStudent Details\n\");\n    printf(\"Roll No: %d\n\", s.rollno);\n    printf(\"Name: %s\n\", s.name);\n    printf(\"Marks: %.2f\", s.marks);\n\n    return 0;\n}",
+      "category": "Structures",
+      "output": "Enter roll number: 1\nEnter name: John\nEnter marks: 85.5\n\nStudent Details\nRoll No: 1\nName: John\nMarks: 85.50"
+    },
+    {
+      "id": 24,
+      "title": "Add Two Matrices",
+      "question": "Write a C program to add two matrices.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\nint main() {\n    int a[10][10], b[10][10], c[10][10];\n    int rows, cols, i, j;\n\n    printf(\"Enter rows and columns: \");\n    scanf(\"%d %d\", &rows, &cols);\n\n    printf(\"Enter first matrix:\n\");\n    for (i = 0; i < rows; i++)\n        for (j = 0; j < cols; j++)\n            scanf(\"%d\", &a[i][j]);\n\n    printf(\"Enter second matrix:\n\");\n    for (i = 0; i < rows; i++)\n        for (j = 0; j < cols; j++)\n            scanf(\"%d\", &b[i][j]);\n\n    for (i = 0; i < rows; i++)\n        for (j = 0; j < cols; j++)\n            c[i][j] = a[i][j] + b[i][j];\n\n    printf(\"Result:\n\");\n\n    for (i = 0; i < rows; i++) {\n        for (j = 0; j < cols; j++)\n            printf(\"%d \", c[i][j]);\n\n        printf(\"\n\");\n    }\n\n    return 0;\n}",
+      "category": "Structures",
+      "output": "Enter rows and columns: 2 2\nEnter first matrix:\n1 2\n3 4\nEnter second matrix:\n5 6\n7 8\nResult:\n6 8 \n10 12 "
+    },
+    {
+      "id": 25,
+      "title": "Stack Using Array",
+      "question": "Write a C program to implement a stack using an array with push, pop and display operations.",
+      "concept": "C Programming Logic",
+      "code": "#include <stdio.h>\n\n#define MAX 100\n\nint stack[MAX];\nint top = -1;\n\nvoid push(int value) {\n    if (top == MAX - 1)\n        printf(\"Stack Overflow\n\");\n    else {\n        top++;\n        stack[top] = value;\n        printf(\"Element pushed\n\");\n    }\n}\n\nvoid pop() {\n    if (top == -1)\n        printf(\"Stack Underflow\n\");\n    else {\n        printf(\"Popped element = %d\n\", stack[top]);\n        top--;\n    }\n}\n\nvoid display() {\n    int i;\n\n    if (top == -1) {\n        printf(\"Stack is empty\n\");\n        return;\n    }\n\n    printf(\"Stack elements: \");\n\n    for (i = top; i >= 0; i--)\n        printf(\"%d \", stack[i]);\n\n    printf(\"\n\");\n}\n\nint main() {\n    int choice, value;\n\n    while (1) {\n        printf(\"\n1. Push\n\");\n        printf(\"2. Pop\n\");\n        printf(\"3. Display\n\");\n        printf(\"4. Exit\n\");\n\n        printf(\"Enter choice: \");\n        scanf(\"%d\", &choice);\n\n        switch (choice) {\n            case 1:\n                printf(\"Enter value: \");\n                scanf(\"%d\", &value);\n                push(value);\n                break;\n\n            case 2:\n                pop();\n                break;\n\n            case 3:\n                display();\n                break;\n\n            case 4:\n                return 0;\n\n            default:\n                printf(\"Invalid choice\n\");\n        }\n    }\n}",
+      "category": "Data Structures",
+      "output": "\n1. Push\n2. Pop\n3. Display\n4. Exit\nEnter choice: 1\nEnter value: 10\nElement pushed"
+    }
+  ],
+  "dsaProblems": [
+    {
+      "id": 1,
+      "topic": "Array",
+      "title": "Two Sum",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 2,
+      "topic": "Array",
+      "title": "Maximum Subarray",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 3,
+      "topic": "Array",
+      "title": "Product of Array Except Self",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 4,
+      "topic": "Array",
+      "title": "Merge Intervals",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 5,
+      "topic": "Array",
+      "title": "Trapping Rain Water",
+      "difficulty": "Hard",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 6,
+      "topic": "String",
+      "title": "Valid Anagram",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 7,
+      "topic": "String",
+      "title": "Longest Substring Without Repeating Characters",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 8,
+      "topic": "String",
+      "title": "Valid Palindrome",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 9,
+      "topic": "String",
+      "title": "Longest Palindromic Substring",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 10,
+      "topic": "String",
+      "title": "String to Integer (atoi)",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 11,
+      "topic": "Stack",
+      "title": "Valid Parentheses",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 12,
+      "topic": "Stack",
+      "title": "Min Stack",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 13,
+      "topic": "Stack",
+      "title": "Next Greater Element",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 14,
+      "topic": "Stack",
+      "title": "Evaluate Reverse Polish Notation",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 15,
+      "topic": "Stack",
+      "title": "Largest Rectangle in Histogram",
+      "difficulty": "Hard",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 16,
+      "topic": "Queue",
+      "title": "Implement Queue Using Array",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 17,
+      "topic": "Queue",
+      "title": "Implement Circular Queue",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 18,
+      "topic": "Queue",
+      "title": "Queue Using Two Stacks",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 19,
+      "topic": "Queue",
+      "title": "First Non-Repeating Character in a Stream",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 20,
+      "topic": "Queue",
+      "title": "Design Circular Deque",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 21,
+      "topic": "Linked List",
+      "title": "Reverse Linked List",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 22,
+      "topic": "Linked List",
+      "title": "Detect Cycle in Linked List",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 23,
+      "topic": "Linked List",
+      "title": "Find Middle of Linked List",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 24,
+      "topic": "Linked List",
+      "title": "Merge Two Sorted Linked Lists",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 25,
+      "topic": "Linked List",
+      "title": "Remove Nth Node From End",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 26,
+      "topic": "Tree",
+      "title": "Binary Tree Preorder Traversal",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 27,
+      "topic": "Tree",
+      "title": "Binary Tree Inorder Traversal",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 28,
+      "topic": "Tree",
+      "title": "Binary Tree Level Order Traversal",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 29,
+      "topic": "Tree",
+      "title": "Maximum Depth of Binary Tree",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 30,
+      "topic": "Tree",
+      "title": "Validate Binary Search Tree",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 31,
+      "topic": "Graph",
+      "title": "Number of Islands",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 32,
+      "topic": "Graph",
+      "title": "Clone Graph",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 33,
+      "topic": "Graph",
+      "title": "BFS Traversal of Graph",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 34,
+      "topic": "Graph",
+      "title": "DFS Traversal of Graph",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 35,
+      "topic": "Graph",
+      "title": "Detect Cycle in Undirected Graph",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 36,
+      "topic": "Binary Search",
+      "title": "Binary Search",
+      "difficulty": "Easy",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 37,
+      "topic": "Binary Search",
+      "title": "Search in Rotated Sorted Array",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 38,
+      "topic": "Binary Search",
+      "title": "Find First and Last Position",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 39,
+      "topic": "Binary Search",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "difficulty": "Medium",
+      "status": "Not Attempted"
+    },
+    {
+      "id": 40,
+      "topic": "Binary Search",
+      "title": "Median of Two Sorted Arrays",
+      "difficulty": "Hard",
+      "status": "Not Attempted"
+    }
+  ]
+}

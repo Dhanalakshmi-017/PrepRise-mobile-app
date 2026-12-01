@@ -1,0 +1,78 @@
+{
+  "test_student": [
+    {
+      "id": "doc_2b6e046b8861",
+      "filename": "placement_policy.txt",
+      "file_size": 183,
+      "chunks_count": 1,
+      "pages_count": 1,
+      "uploaded_at": 1795446814.7080512,
+      "stored_in_chroma": true
+    }
+  ],
+  "student_user": [
+    {
+      "id": "doc_4c2bc906c2c0",
+      "filename": "what_uis_the_main_idea.txt",
+      "file_size": 2917,
+      "chunks_count": 3,
+      "pages_count": 1,
+      "uploaded_at": 1796014617.5639708,
+      "stored_in_chroma": true,
+      "conversation_id": "conv_661516b80b6b"
+    },
+    {
+      "id": "doc_b8e0d6ab6fcf",
+      "filename": "ki_hacks_ppt.pptx",
+      "file_size": 7432732,
+      "chunks_count": 8,
+      "pages_count": 8,
+      "uploaded_at": 1795965559.9040186,
+      "stored_in_chroma": true,
+      "conversation_id": null
+    }
+  ],
+  "student_test_user": [
+    {
+      "id": "doc_cd8f66d899c3",
+      "filename": "PrepRise_Placement_Guide.txt",
+      "file_size": 256,
+      "chunks_count": 1,
+      "pages_count": 1,
+      "uploaded_at": 1795509287.343667,
+      "stored_in_chroma": true
+    },
+    {
+      "id": "doc_bde40dce90bf",
+      "filename": "PrepRise_Placement_Guide.txt",
+      "file_size": 256,
+      "chunks_count": 1,
+      "pages_count": 1,
+      "uploaded_at": 1795508788.2781136,
+      "stored_in_chroma": true
+    }
+  ],
+  "test_user": [
+    {
+      "id": "doc_b7df4a9e4b97",
+      "filename": "test.txt",
+      "file_size": 44,
+      "chunks_count": 1,
+      "pages_count": 1,
+      "uploaded_at": 1795509185.3583574,
+      "stored_in_chroma": true
+    }
+  ],
+  "default_user": [
+    {
+      "id": "doc_82b2892e6cdb",
+      "filename": "Binary_Search_Notes.txt",
+      "file_size": 119,
+      "chunks_count": 1,
+      "pages_count": 1,
+      "uploaded_at": 1795596116.7691195,
+      "stored_in_chroma": true,
+      "conversation_id": null
+    }
+  ]
+}

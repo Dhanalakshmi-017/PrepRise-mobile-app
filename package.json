@@ -1,0 +1,23 @@
+{
+  "name": "preprise",
+  "version": "1.0.0",
+  "description": "PrepRise Placement Preparation Platform with AI HR Interview Engine",
+  "main": "server.py",
+  "scripts": {
+    "dev": "python server.py",
+    "start": "python server.py",
+    "serve": "python server.py"
+  },
+  "keywords": [
+    "preprise",
+    "placement",
+    "interview-prep",
+    "mock-interview",
+    "ai"
+  ],
+  "author": "PrepRise",
+  "license": "ISC",
+  "dependencies": {
+    "react-router": "^8.5.3"
+  }
+}
